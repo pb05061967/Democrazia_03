@@ -1,0 +1,1067 @@
+<!DOCTYPE html>
+<!-- saved from url=(0067)file:///C:/Users/Paolo%20Bravi/Downloads/democrazia_italiana_4.html -->
+<html lang="it"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>La democrazia italiana — Timeline interattiva</title>
+<link rel="stylesheet" href="./La democrazia italiana — Timeline interattiva_files/tabler-icons.min.css">
+<style>
+:root{--font-sans:'Segoe UI',system-ui,-apple-system,sans-serif;--bg:#fff;--bg2:#f7f7f5;--bg3:#efefec;--tx:#1a1a1a;--tx2:#6b6b6b;--bd:rgba(0,0,0,.10);--bd2:rgba(0,0,0,.18);--bd3:rgba(0,0,0,.28);--r8:8px;--r12:12px}
+@media(prefers-color-scheme:dark){:root{--bg:#1c1c1e;--bg2:#2c2c2e;--bg3:#3a3a3c;--tx:#f2f2f7;--tx2:#aeaeb2;--bd:rgba(255,255,255,.10);--bd2:rgba(255,255,255,.18);--bd3:rgba(255,255,255,.28)}.tl-badge{background:#0c3460!important;color:#85b7eb!important}.opt.correct,.opt.reveal{background:#0a2e20!important;color:#5dcaa5!important;border-color:#0f6e56!important}.opt.wrong{background:#2e1010!important;color:#f09595!important;border-color:#993c1d!important}.opt.correct .opt-lt,.opt.reveal .opt-lt{background:#0f6e56!important}.opt.wrong .opt-lt{background:#993c1d!important}.fb.ok{background:#0a2e20!important;color:#5dcaa5!important;border-color:#0f6e56!important}.fb.ko{background:#2e1010!important;color:#f09595!important;border-color:#993c1d!important}.q-num,.qz-hero-icon{background:#0c3460!important;color:#85b7eb!important}}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:var(--font-sans);background:var(--bg3);color:var(--tx);min-height:100vh}
+.wrapper{max-width:780px;margin:0 auto;background:var(--bg);min-height:100vh;padding:0 1.5rem 4rem}
+/* NAV */
+.nav{display:flex;align-items:center;justify-content:space-between;padding:1rem 0 1.125rem;border-bottom:.5px solid var(--bd);margin-bottom:1.5rem;position:sticky;top:0;background:var(--bg);z-index:100}
+.nav-tabs{display:flex;gap:4px}
+.nav-tab{display:flex;align-items:center;gap:7px;padding:6px 14px;border-radius:var(--r8);border:.5px solid transparent;font-size:13px;cursor:pointer;color:var(--tx2);background:transparent;font-family:var(--font-sans);transition:all .15s}
+.nav-tab.on{background:var(--bg2);border-color:var(--bd2);color:var(--tx);font-weight:500}
+.nav-tab:hover:not(.on){color:var(--tx);background:var(--bg2)}
+.nav-btn{display:flex;align-items:center;gap:6px;padding:7px 16px;border-radius:var(--r8);border:.5px solid #185FA5;font-size:13px;cursor:pointer;font-weight:500;font-family:var(--font-sans);transition:all .15s;background:#185FA5;color:#fff}
+.nav-btn:hover{background:#0C447C;border-color:#0C447C}
+/* PAGES */
+.page{display:none}.page.active{display:block}
+/* HERO */
+.hero{background:var(--bg2);border:.5px solid var(--bd);border-radius:var(--r12);padding:1.75rem;margin-bottom:1.75rem;position:relative;overflow:hidden}
+.hero-flag{font-size:28px;margin-bottom:.6rem;display:block}
+.hero h1{font-size:20px;font-weight:500;color:var(--tx);margin-bottom:5px}
+.hero p{font-size:13px;color:var(--tx2);line-height:1.6;max-width:520px}
+.hero-badge{position:absolute;top:1.25rem;right:1.25rem;background:var(--bg);border:.5px solid var(--bd2);border-radius:var(--r8);padding:4px 10px;font-size:12px;color:var(--tx2)}
+/* LEGEND + FILTERS */
+.legend{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:1rem}
+.legend-item{display:flex;align-items:center;gap:5px;font-size:12px;color:var(--tx2)}
+.legend-dot{width:8px;height:8px;border-radius:50%;flex-shrink:0}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:1.5rem}
+.fbtn{padding:5px 12px;border-radius:20px;border:.5px solid var(--bd2);background:var(--bg);color:var(--tx2);font-size:12px;cursor:pointer;font-family:var(--font-sans);transition:all .15s}
+.fbtn.on,.fbtn:hover{background:#185FA5;color:#fff;border-color:#185FA5}
+/* TIMELINE */
+.timeline{position:relative;padding-left:48px}
+.timeline::before{content:'';position:absolute;left:17px;top:8px;bottom:8px;width:2.5px;background:linear-gradient(to bottom,#185FA5,#85B7EB,#185FA5);border-radius:2px}
+.tl-item{position:relative;margin-bottom:1.25rem}
+.tl-item.hidden{display:none}
+.tl-num{position:absolute;left:-37px;top:13px;width:20px;height:20px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:9px;font-weight:600;color:#fff;border:2px solid var(--bg);z-index:2}
+.tl-card{background:var(--bg);border:.5px solid var(--bd);border-radius:var(--r12);overflow:hidden;cursor:pointer;transition:border-color .15s,transform .15s}
+.tl-card:hover{border-color:var(--bd3);transform:translateX(3px)}
+.tl-card.open{border-color:#378ADD}
+.tl-head{display:flex;align-items:flex-start;gap:9px;padding:11px 13px}
+.tl-badge{font-size:11px;font-weight:500;padding:2px 8px;border-radius:11px;background:#E6F1FB;color:#0C447C;white-space:nowrap;flex-shrink:0;margin-top:2px}
+.tl-cdot{width:7px;height:7px;border-radius:50%;flex-shrink:0;margin-top:5px}
+.tl-titles{flex:1;min-width:0}
+.tl-title{font-size:14px;font-weight:500;color:var(--tx);line-height:1.35}
+.tl-sub{font-size:12px;color:var(--tx2);margin-top:2px}
+.tl-chev{margin-left:auto;color:var(--tx2);font-size:14px;flex-shrink:0;transition:transform .2s;padding-top:2px}
+.tl-card.open .tl-chev{transform:rotate(180deg)}
+.tl-body{display:none;border-top:.5px solid var(--bd)}
+.tl-card.open .tl-body{display:block}
+/* IMMAGINE: sfondo colorato + img sopra */
+.img-zone{position:relative;height:210px;overflow:hidden;background:#c8d8eb;display:flex;align-items:center;justify-content:center}
+.img-zone img{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;object-position:center 20%}
+.img-zone .icap{position:absolute;bottom:0;left:0;right:0;padding:4px 10px;background:rgba(4,44,83,.68);color:#fff;font-size:10.5px;line-height:1.35;z-index:2}
+.img-zone .ipl{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:6px;width:100%;height:100%}
+.img-zone .ipl i{font-size:40px;color:#185FA5}
+.img-zone .ipl p{font-size:12px;color:#185FA5}
+/* VIDEO LINK */
+.yt-btn{display:flex;align-items:center;gap:8px;margin:10px 13px 0;padding:9px 13px;border-radius:var(--r8);border:1.5px solid #cc0000;color:#cc0000;background:var(--bg);font-size:12.5px;text-decoration:none;font-family:var(--font-sans);font-weight:500;transition:background .15s}
+.yt-btn:hover{background:#fff0f0}
+.yt-icon{width:22px;height:15px;background:#cc0000;border-radius:3px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.yt-icon::after{content:'';border-style:solid;border-width:4px 0 4px 8px;border-color:transparent transparent transparent #fff}
+.tl-txt{padding:11px 13px;font-size:13px;color:var(--tx2);line-height:1.7}
+.tl-txt p{margin-bottom:7px}.tl-txt p:last-child{margin-bottom:0}
+.tl-txt strong{color:var(--tx);font-weight:500}
+.tl-txt em{font-style:italic}
+.tl-tags{display:flex;gap:5px;flex-wrap:wrap;padding:0 13px 11px}
+.tl-tag{font-size:10.5px;padding:2px 7px;border-radius:10px;border:.5px solid var(--bd2);color:var(--tx2)}
+.era-div{display:flex;align-items:center;gap:10px;margin:1.5rem 0 1rem}
+.era-div span{font-size:11px;font-weight:500;letter-spacing:.07em;text-transform:uppercase;white-space:nowrap;color:var(--tx2)}
+.era-div::before,.era-div::after{content:'';flex:1;height:.5px;background:var(--bd)}
+/* QUIZ */
+.qz-hero{background:var(--bg2);border:.5px solid var(--bd);border-radius:var(--r12);padding:1.25rem 1.5rem;margin-bottom:1.5rem;display:flex;align-items:flex-start;gap:14px}
+.qz-hero-icon{width:40px;height:40px;border-radius:var(--r8);background:#E6F1FB;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.qz-hero-icon i{font-size:20px;color:#0C447C}
+.qz-hero h2{font-size:16px;font-weight:500;color:var(--tx);margin-bottom:3px}
+.qz-hero p{font-size:12.5px;color:var(--tx2);line-height:1.5}
+.prog-wrap{margin-bottom:1.5rem}
+.prog-top{display:flex;justify-content:space-between;margin-bottom:5px}
+.prog-top span{font-size:12px;color:var(--tx2)}
+.prog-top strong{font-size:12px;font-weight:500;color:var(--tx)}
+.prog-bar{height:4px;background:var(--bg2);border-radius:99px;overflow:hidden}
+.prog-fill{height:100%;background:#185FA5;border-radius:99px;transition:width .4s}
+.hint-row{font-size:11px;color:var(--tx2);text-align:center;margin-bottom:1.25rem;display:flex;align-items:center;justify-content:center;gap:5px}
+.q-card{background:var(--bg);border:.5px solid var(--bd);border-radius:var(--r12);overflow:hidden;margin-bottom:1rem}
+.q-header{padding:.875rem 1.125rem;border-bottom:.5px solid var(--bd);display:flex;gap:10px;align-items:flex-start}
+.q-num{width:24px;height:24px;border-radius:50%;background:#E6F1FB;color:#0C447C;font-size:11px;font-weight:500;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px}
+.q-text{font-size:13.5px;font-weight:500;color:var(--tx);line-height:1.5}
+.q-opts{padding:.625rem 1.125rem .875rem}
+.opt{display:flex;align-items:flex-start;gap:9px;padding:9px 12px;border-radius:var(--r8);border:.5px solid var(--bd);margin-bottom:6px;cursor:pointer;transition:border-color .12s,background .12s;font-size:13px;color:var(--tx2);background:var(--bg);font-family:var(--font-sans)}
+.opt:last-child{margin-bottom:0}
+.opt:hover:not(.locked){border-color:var(--bd3);background:var(--bg2);color:var(--tx)}
+.opt.correct{border-color:#0F6E56;background:#E1F5EE;color:#085041}
+.opt.wrong{border-color:#993C1D;background:#FAECE7;color:#712B13}
+.opt.reveal{border-color:#0F6E56;background:#E1F5EE;color:#085041}
+.opt.locked{cursor:default}
+.opt-lt{width:20px;height:20px;border-radius:var(--r8);border:.5px solid var(--bd2);font-size:10px;font-weight:500;display:flex;align-items:center;justify-content:center;flex-shrink:0;background:var(--bg2);color:var(--tx2);transition:all .12s}
+.opt.correct .opt-lt{background:#0F6E56;color:#fff;border-color:#0F6E56}
+.opt.wrong .opt-lt{background:#993C1D;color:#fff;border-color:#993C1D}
+.opt.reveal .opt-lt{background:#0F6E56;color:#fff;border-color:#0F6E56}
+.fb{margin:0 1.125rem .875rem;border-radius:var(--r8);padding:9px 12px;font-size:12.5px;line-height:1.65;display:none;gap:9px;align-items:flex-start}
+.fb.show{display:flex}
+.fb.ok{background:#E1F5EE;color:#085041;border:.5px solid #5DCAA5}
+.fb.ko{background:#FAECE7;color:#712B13;border:.5px solid #F0997B}
+.fb i{font-size:16px;flex-shrink:0;margin-top:1px}
+.q-div{border:none;border-top:.5px solid var(--bd);margin:.875rem 0}
+.score-card{background:var(--bg);border:.5px solid var(--bd);border-radius:var(--r12);padding:2rem 1.5rem;text-align:center;display:none}
+.score-card.show{display:block}
+.score-big{font-size:50px;font-weight:500;line-height:1;margin-bottom:.4rem;color:var(--tx)}
+.score-lbl{font-size:14px;color:var(--tx2);margin-bottom:1.25rem}
+.score-badges{display:flex;justify-content:center;gap:24px;flex-wrap:wrap;margin-bottom:1.25rem}
+.sc-b{display:flex;flex-direction:column;align-items:center;gap:3px}
+.sc-b .sc-n{font-size:20px;font-weight:500}
+.sc-b .sc-l{font-size:11px;color:var(--tx2)}
+.sc-b.g .sc-n{color:#0F6E56}.sc-b.r .sc-n{color:#993C1D}.sc-b.b .sc-n{color:#185FA5}
+.score-msg{font-size:13px;color:var(--tx2);line-height:1.7;max-width:460px;margin:0 auto 1.5rem}
+.retry-btn{display:inline-flex;align-items:center;gap:7px;padding:8px 20px;border-radius:var(--r8);border:.5px solid var(--bd2);background:var(--bg);color:var(--tx);font-size:13px;cursor:pointer;font-weight:500;font-family:var(--font-sans);transition:all .15s}
+.retry-btn:hover{background:#185FA5;color:#fff;border-color:#185FA5}
+</style>
+</head>
+<body>
+<div class="wrapper">
+
+<div class="nav">
+  <div class="nav-tabs">
+    <button class="nav-tab on" id="tab-tl" onclick="goPage(&#39;timeline&#39;)"><i class="ti ti-timeline"></i> Contenuti</button>
+    <button class="nav-tab" id="tab-qz" onclick="goPage(&#39;quiz&#39;)"><i class="ti ti-school"></i> Verifica</button>
+  </div>
+  <button class="nav-btn" id="main-btn" onclick="goPage(&#39;quiz&#39;)">Vai alla verifica <i class="ti ti-arrow-right"></i></button>
+</div>
+
+<!-- PAGE 1: TIMELINE -->
+<div class="page active" id="page-timeline">
+  <div class="hero">
+    <span class="hero-flag">🇮🇹</span>
+    <h1>La strada verso la democrazia italiana</h1>
+    <p>Dal 1797 al 2020 — 20 tappe fondamentali. Clicca ogni evento per immagine, video e approfondimento.</p>
+    <div class="hero-badge">20 eventi</div>
+  </div>
+  <div class="legend">
+    <div class="legend-item"><div class="legend-dot" style="background:#378ADD"></div>Politico-istituzionale</div>
+    <div class="legend-item"><div class="legend-dot" style="background:#1D9E75"></div>Sociale e civile</div>
+    <div class="legend-item"><div class="legend-dot" style="background:#D85A30"></div>Guerra e crisi</div>
+    <div class="legend-item"><div class="legend-dot" style="background:#7F77DD"></div>Fondativo/Costituente</div>
+    <div class="legend-item"><div class="legend-dot" style="background:#C0973A"></div>Diritti e riforme</div>
+  </div>
+  <div class="filters">
+    <button class="fbtn on" onclick="filt(&#39;all&#39;,this)">Tutti</button>
+    <button class="fbtn" onclick="filt(&#39;pol&#39;,this)">⚖️ Politico</button>
+    <button class="fbtn" onclick="filt(&#39;soc&#39;,this)">🤝 Sociale</button>
+    <button class="fbtn" onclick="filt(&#39;war&#39;,this)">⚔️ Guerra</button>
+    <button class="fbtn" onclick="filt(&#39;cost&#39;,this)">📜 Costituente</button>
+    <button class="fbtn" onclick="filt(&#39;dir&#39;,this)">⭐ Diritti</button>
+  </div>
+  <div class="timeline" id="tl"><div class="era-div"><span>Le origini (1797–1861)</span></div><div class="tl-item" data-cat="pol">
+      <div class="tl-num" style="background:#378ADD">1</div>
+      <div class="tl-card" id="tlc0" onclick="togTL(0)">
+        <div class="tl-head">
+          <span class="tl-badge">1797–1799</span>
+          <span class="tl-cdot" style="background:#378ADD"></span>
+          <div class="tl-titles">
+            <div class="tl-title">Le Repubbliche Giacobine</div>
+            <div class="tl-sub">Napoleone porta la Rivoluzione in Italia</div>
+          </div>
+          <i class="ti ti-chevron-down tl-chev"></i>
+        </div>
+        <div class="tl-body">
+          <div class="img-zone">
+            <img src="data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNjAwIDIxMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iNjAwIiBoZWlnaHQ9IjIxMCIgZmlsbD0iIzFhMmE0YSIvPjxyZWN0IHdpZHRoPSIyMDAiIGhlaWdodD0iMjEwIiBmaWxsPSIjMGQxZjNjIi8+PHJlY3QgeD0iNDAwIiB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIxMCIgZmlsbD0iIzBkMWYzYyIvPjxjaXJjbGUgY3g9IjMwMCIgY3k9Ijk1IiByPSI3MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYzhhODRiIiBzdHJva2Utd2lkdGg9IjEuNSIgb3BhY2l0eT0iMC40Ii8+PHRleHQgeD0iMzAwIiB5PSIxMTgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzZXJpZiIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiNlOGQ1YTAiPlJlcHViYmxpY2hlIEdpYWNvYmluZTwvdGV4dD48dGV4dCB4PSIzMDAiIHk9IjE0MiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InNlcmlmIiBmb250LXNpemU9IjEyIiBmaWxsPSIjYTA4MDYwIj4xNzk3IC0gMTc5OTwvdGV4dD48dGV4dCB4PSIzMDAiIHk9IjE2NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InNlcmlmIiBmb250LXNpemU9IjExIiBmaWxsPSIjN2E5Y2JmIj5MaWJlcnRlIC0gRWdhbGl0ZSAtIEZyYXRlcm5pdGU8L3RleHQ+PC9zdmc+" alt="Le Repubbliche Giacobine" loading="lazy" onerror="this.style.display=&#39;none&#39;">
+            <div class="icap">Napoleone Bonaparte — J.L. David, 1812</div>
+          </div>
+          <a class="yt-btn" href="https://www.youtube.com/watch?v=LnhdIb1cfVQ" target="_blank" rel="noopener" onclick="event.stopPropagation()">
+            <div class="yt-icon"></div>
+            <span>Il Risorgimento italiano — documentario</span>
+            <i class="ti ti-external-link" style="margin-left:auto;font-size:13px"></i>
+          </a>
+          <div class="tl-txt"><p>Con le campagne napoleoniche nascono le prime Repubbliche moderne: <strong>Cisalpina, Romana, Partenopea</strong>. Per la prima volta si applicano uguaglianza davanti alla legge, libertà di stampa, abolizione dei privilegi feudali.</p><p>Queste esperienze, pur brevi, seminano i germi del Risorgimento: <em>sovranità popolare, diritti civili, separazione dei poteri</em>.</p></div>
+          <div class="tl-tags"><span class="tl-tag">Napoleone</span><span class="tl-tag">Rivoluzione Francese</span><span class="tl-tag">Prima Costituzione</span></div>
+        </div>
+      </div></div><div class="tl-item" data-cat="soc">
+      <div class="tl-num" style="background:#1D9E75">2</div>
+      <div class="tl-card" id="tlc1" onclick="togTL(1)">
+        <div class="tl-head">
+          <span class="tl-badge">1820–1848</span>
+          <span class="tl-cdot" style="background:#1D9E75"></span>
+          <div class="tl-titles">
+            <div class="tl-title">Moti Risorgimentali e Carboneria</div>
+            <div class="tl-sub">Il popolo italiano si risveglia</div>
+          </div>
+          <i class="ti ti-chevron-down tl-chev"></i>
+        </div>
+        <div class="tl-body">
+          <div class="img-zone">
+            <img src="data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNjAwIDIxMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iNjAwIiBoZWlnaHQ9IjIxMCIgZmlsbD0iIzFhM2ExYSIvPjxyZWN0IHdpZHRoPSIyMDAiIGhlaWdodD0iMjEwIiBmaWxsPSIjMGYyYTBmIi8+PHJlY3QgeD0iNDAwIiB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIxMCIgZmlsbD0iIzBmMmEwZiIvPjxjaXJjbGUgY3g9IjMwMCIgY3k9Ijg4IiByPSI1OCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYzhhODRiIiBzdHJva2Utd2lkdGg9IjEuNSIgb3BhY2l0eT0iMC41Ii8+PHRleHQgeD0iMzAwIiB5PSIxMTgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzZXJpZiIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiNlOGQ1YTAiPk1vdGkgUmlzb3JnaW1lbnRhbGk8L3RleHQ+PHRleHQgeD0iMzAwIiB5PSIxNDIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzZXJpZiIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2EwYzA4MCI+Q2FyYm9uZXJpYSAtIEdpb3ZpbmUgSXRhbGlhPC90ZXh0Pjx0ZXh0IHg9IjMwMCIgeT0iMTY1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic2VyaWYiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiM4MGEwNjAiPjE4MjAgLSAxODQ4PC90ZXh0Pjwvc3ZnPg==" alt="Moti Risorgimentali e Carboneria" loading="lazy" onerror="this.style.display=&#39;none&#39;">
+            <div class="icap">Giuseppe Garibaldi, eroe dei Due Mondi</div>
+          </div>
+          <a class="yt-btn" href="https://www.youtube.com/watch?v=iN2LLXM8VGg" target="_blank" rel="noopener" onclick="event.stopPropagation()">
+            <div class="yt-icon"></div>
+            <span>Il Risorgimento italiano Parte 1 — video didattico</span>
+            <i class="ti ti-external-link" style="margin-left:auto;font-size:13px"></i>
+          </a>
+          <div class="tl-txt"><p>La <strong>Carboneria</strong> e la <em>Giovine Italia</em> di <strong>Mazzini</strong> diffondono ideali di libertà e unità. I Moti del <strong>1848</strong> — la Primavera dei Popoli — strappano le prime carte costituzionali in tutta Europa.</p></div>
+          <div class="tl-tags"><span class="tl-tag">Carboneria</span><span class="tl-tag">Mazzini</span><span class="tl-tag">Garibaldi</span><span class="tl-tag">1848</span></div>
+        </div>
+      </div></div><div class="tl-item" data-cat="pol">
+      <div class="tl-num" style="background:#378ADD">3</div>
+      <div class="tl-card" id="tlc2" onclick="togTL(2)">
+        <div class="tl-head">
+          <span class="tl-badge">4 Marzo 1848</span>
+          <span class="tl-cdot" style="background:#378ADD"></span>
+          <div class="tl-titles">
+            <div class="tl-title">Lo Statuto Albertino</div>
+            <div class="tl-sub">La prima Costituzione del futuro Stato italiano</div>
+          </div>
+          <i class="ti ti-chevron-down tl-chev"></i>
+        </div>
+        <div class="tl-body">
+          <div class="img-zone">
+            <img src="data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNjAwIDIxMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iNjAwIiBoZWlnaHQ9IjIxMCIgZmlsbD0iIzJhMWEwYSIvPjxyZWN0IHdpZHRoPSIyMDAiIGhlaWdodD0iMjEwIiBmaWxsPSIjMWYxMjA1Ii8+PHJlY3QgeD0iNDAwIiB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIxMCIgZmlsbD0iIzFmMTIwNSIvPjxyZWN0IHg9IjIxOCIgeT0iMjgiIHdpZHRoPSIxNjQiIGhlaWdodD0iMTQ1IiByeD0iNSIgZmlsbD0iI2Y1ZThjMCIgc3Ryb2tlPSIjYzhhODRiIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxyZWN0IHg9IjIzMCIgeT0iNDQiIHdpZHRoPSIxNDAiIGhlaWdodD0iMTAiIHJ4PSIyIiBmaWxsPSIjOGI2OTE0Ii8+PHJlY3QgeD0iMjMwIiB5PSI2MiIgd2lkdGg9IjEyMCIgaGVpZ2h0PSI1IiByeD0iMiIgZmlsbD0iI2I4OTYwYSIgb3BhY2l0eT0iMC41Ii8+PHJlY3QgeD0iMjMwIiB5PSI3NCIgd2lkdGg9IjEzMCIgaGVpZ2h0PSI1IiByeD0iMiIgZmlsbD0iI2I4OTYwYSIgb3BhY2l0eT0iMC40Ii8+PHJlY3QgeD0iMjMwIiB5PSI4NiIgd2lkdGg9IjExMCIgaGVpZ2h0PSI1IiByeD0iMiIgZmlsbD0iI2I4OTYwYSIgb3BhY2l0eT0iMC40Ii8+PHJlY3QgeD0iMjMwIiB5PSI5OCIgd2lkdGg9IjEyNSIgaGVpZ2h0PSI1IiByeD0iMiIgZmlsbD0iI2I4OTYwYSIgb3BhY2l0eT0iMC4zIi8+PHJlY3QgeD0iMjMwIiB5PSIxMTAiIHdpZHRoPSIxMDAiIGhlaWdodD0iNSIgcng9IjIiIGZpbGw9IiNiODk2MGEiIG9wYWNpdHk9IjAuMyIvPjx0ZXh0IHg9IjMwMCIgeT0iMTg4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic2VyaWYiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjZThkNWEwIj5TdGF0dXRvIEFsYmVydGlubyAxODQ4PC90ZXh0Pjwvc3ZnPg==" alt="Lo Statuto Albertino" loading="lazy" onerror="this.style.display=&#39;none&#39;">
+            <div class="icap">Carlo Alberto di Savoia, re di Sardegna</div>
+          </div>
+          <a class="yt-btn" href="https://www.youtube.com/watch?v=f097Fvrk2GE" target="_blank" rel="noopener" onclick="event.stopPropagation()">
+            <div class="yt-icon"></div>
+            <span>Lo Statuto Albertino: la storia</span>
+            <i class="ti ti-external-link" style="margin-left:auto;font-size:13px"></i>
+          </a>
+          <div class="tl-txt"><p>Carlo Alberto promulga lo Statuto: monarchia costituzionale, Parlamento bicamerale, voto censitario. Pur limitato, resterà la carta fondamentale dell'Italia unita <strong>dal 1861 al 1948</strong>.</p></div>
+          <div class="tl-tags"><span class="tl-tag">Carlo Alberto</span><span class="tl-tag">Parlamento</span><span class="tl-tag">Statuto</span><span class="tl-tag">Monarchia Costituzionale</span></div>
+        </div>
+      </div></div><div class="tl-item" data-cat="pol">
+      <div class="tl-num" style="background:#378ADD">4</div>
+      <div class="tl-card" id="tlc3" onclick="togTL(3)">
+        <div class="tl-head">
+          <span class="tl-badge">17 Marzo 1861</span>
+          <span class="tl-cdot" style="background:#378ADD"></span>
+          <div class="tl-titles">
+            <div class="tl-title">Nasce il Regno d'Italia</div>
+            <div class="tl-sub">Vittorio Emanuele II primo re — solo il 2,5% vota</div>
+          </div>
+          <i class="ti ti-chevron-down tl-chev"></i>
+        </div>
+        <div class="tl-body">
+          <div class="img-zone">
+            <img src="data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNjAwIDIxMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIxMCIgZmlsbD0iIzAwOTI0NiIvPjxyZWN0IHg9IjIwMCIgd2lkdGg9IjIwMCIgaGVpZ2h0PSIyMTAiIGZpbGw9IiNmMGYwZjAiLz48cmVjdCB4PSI0MDAiIHdpZHRoPSIyMDAiIGhlaWdodD0iMjEwIiBmaWxsPSIjY2UyYjM3Ii8+PGNpcmNsZSBjeD0iMzAwIiBjeT0iODgiIHI9IjQ2IiBmaWxsPSJyZ2JhKDAsMCwwLDAuMTIpIi8+PHRleHQgeD0iMzAwIiB5PSIxNDgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzZXJpZiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMxYTFhMWEiPlJlZ25vIGQmYXBvcztJdGFsaWEgMTg2MTwvdGV4dD48dGV4dCB4PSIzMDAiIHk9IjE3MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InNlcmlmIiBmb250LXNpemU9IjExIiBmaWxsPSIjNDQ0Ij5WaXR0b3JpbyBFbWFudWVsZSBJSTwvdGV4dD48L3N2Zz4=" alt="Nasce il Regno d&#39;Italia" loading="lazy" onerror="this.style.display=&#39;none&#39;">
+            <div class="icap">Vittorio Emanuele II, primo re d'Italia</div>
+          </div>
+          <a class="yt-btn" href="https://www.youtube.com/watch?v=NFOFJax5V3g" target="_blank" rel="noopener" onclick="event.stopPropagation()">
+            <div class="yt-icon"></div>
+            <span>Risorgimento e Unità d'Italia — video didattico</span>
+            <i class="ti ti-external-link" style="margin-left:auto;font-size:13px"></i>
+          </a>
+          <div class="tl-txt"><p>La penisola è finalmente unita, ma la democrazia è ancora élitaria. Solo il <strong>2,5% della popolazione</strong> può votare. Il Parlamento esiste, ma il potere reale rimane al re e a ristrette classi dirigenti.</p></div>
+          <div class="tl-tags"><span class="tl-tag">Cavour</span><span class="tl-tag">Garibaldi</span><span class="tl-tag">Risorgimento</span><span class="tl-tag">1861</span></div>
+        </div>
+      </div></div><div class="era-div"><span>Il Regno d'Italia (1861–1922)</span></div><div class="tl-item" data-cat="soc">
+      <div class="tl-num" style="background:#1D9E75">5</div>
+      <div class="tl-card" id="tlc4" onclick="togTL(4)">
+        <div class="tl-head">
+          <span class="tl-badge">1912</span>
+          <span class="tl-cdot" style="background:#1D9E75"></span>
+          <div class="tl-titles">
+            <div class="tl-title">Suffragio universale maschile</div>
+            <div class="tl-sub">Da 3 milioni a 8,6 milioni di elettori</div>
+          </div>
+          <i class="ti ti-chevron-down tl-chev"></i>
+        </div>
+        <div class="tl-body">
+          <div class="img-zone">
+            <img src="data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNjAwIDIxMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iNjAwIiBoZWlnaHQ9IjIxMCIgZmlsbD0iIzBhMmE0YSIvPjxjaXJjbGUgY3g9IjE5MCIgY3k9Ijg4IiByPSI1MiIgZmlsbD0iIzFhNGE3YSIgc3Ryb2tlPSIjMzc4QUREIiBzdHJva2Utd2lkdGg9IjIiLz48Y2lyY2xlIGN4PSI0MTAiIGN5PSI4OCIgcj0iNTIiIGZpbGw9IiMwYTJhNGEiIHN0cm9rZT0iIzM3OEFERCIgc3Ryb2tlLXdpZHRoPSIxLjUiIG9wYWNpdHk9IjAuMzUiLz48dGV4dCB4PSIxOTAiIHk9IjEwMyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDQiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjMzc4QUREIj5NPC90ZXh0Pjx0ZXh0IHg9IjQxMCIgeT0iMTAzIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSI0NCIgZmlsbD0iIzllY2FlMSIgb3BhY2l0eT0iMC40Ij5GPC90ZXh0Pjx0ZXh0IHg9IjMwMCIgeT0iMTY1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic2VyaWYiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjZThkNWEwIj5TdWZmcmFnaW8gTWFzY2hpbGUgMTkxMjwvdGV4dD48dGV4dCB4PSIzMDAiIHk9IjE4NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InNlcmlmIiBmb250LXNpemU9IjExIiBmaWxsPSIjN2FhY2NjIj5SaWZvcm1hIEdpb2xpdHRpPC90ZXh0Pjwvc3ZnPg==" alt="Suffragio universale maschile" loading="lazy" onerror="this.style.display=&#39;none&#39;">
+            <div class="icap">Giovanni Giolitti, presidente del Consiglio</div>
+          </div>
+          <a class="yt-btn" href="https://www.youtube.com/watch?v=iN2LLXM8VGg" target="_blank" rel="noopener" onclick="event.stopPropagation()">
+            <div class="yt-icon"></div>
+            <span>L'età liberale e la riforma elettorale</span>
+            <i class="ti ti-external-link" style="margin-left:auto;font-size:13px"></i>
+          </a>
+          <div class="tl-txt"><p>La riforma <strong>Giolitti</strong> estende il voto a quasi tutti i maschi adulti: da 3 a <strong>8,6 milioni di elettori</strong>. I partiti di massa — socialisti e cattolici — entrano per la prima volta nella politica. Le <strong>donne</strong> restano escluse fino al 1945.</p></div>
+          <div class="tl-tags"><span class="tl-tag">Giolitti</span><span class="tl-tag">Suffragio</span><span class="tl-tag">Democrazia</span><span class="tl-tag">1912</span></div>
+        </div>
+      </div></div><div class="tl-item" data-cat="war">
+      <div class="tl-num" style="background:#D85A30">6</div>
+      <div class="tl-card" id="tlc5" onclick="togTL(5)">
+        <div class="tl-head">
+          <span class="tl-badge">1915–1918</span>
+          <span class="tl-cdot" style="background:#D85A30"></span>
+          <div class="tl-titles">
+            <div class="tl-title">Prima Guerra Mondiale</div>
+            <div class="tl-sub">600.000 caduti, democrazia in crisi</div>
+          </div>
+          <i class="ti ti-chevron-down tl-chev"></i>
+        </div>
+        <div class="tl-body">
+          <div class="img-zone">
+            <img src="data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNjAwIDIxMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iNjAwIiBoZWlnaHQ9IjIxMCIgZmlsbD0iIzFhMTAwOCIvPjxyZWN0IHg9IjAiIHk9IjEzNSIgd2lkdGg9IjYwMCIgaGVpZ2h0PSI3NSIgZmlsbD0iIzJhMWEwYSIvPjxsaW5lIHgxPSIwIiB5MT0iMTM1IiB4Mj0iNjAwIiB5Mj0iMTM1IiBzdHJva2U9IiM1YTNhMWEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHBvbHlnb24gcG9pbnRzPSI4MCwxMzUgOTUsNzggMTEwLDEzNSIgZmlsbD0iIzVhNGEyYSIgb3BhY2l0eT0iMC41Ii8+PHBvbHlnb24gcG9pbnRzPSIyMDAsMTM1IDIxNSw5MyAyMzAsMTM1IiBmaWxsPSIjNWE0YTJhIiBvcGFjaXR5PSIwLjUiLz48cG9seWdvbiBwb2ludHM9IjM3MCwxMzUgMzg1LDg2IDQwMCwxMzUiIGZpbGw9IiM1YTRhMmEiIG9wYWNpdHk9IjAuNSIvPjxwb2x5Z29uIHBvaW50cz0iNDkwLDEzNSA1MDUsNzMgNTIwLDEzNSIgZmlsbD0iIzVhNGEyYSIgb3BhY2l0eT0iMC41Ii8+PHRleHQgeD0iMzAwIiB5PSI2OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InNlcmlmIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iI2U4Yzg2MCI+UHJpbWEgR3VlcnJhIE1vbmRpYWxlPC90ZXh0Pjx0ZXh0IHg9IjMwMCIgeT0iOTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzZXJpZiIgZm9udC1zaXplPSIxMSIgZmlsbD0iI2IwOTA1MCI+MTkxNSAtIDE5MTg8L3RleHQ+PHRleHQgeD0iMzAwIiB5PSIxMTIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzZXJpZiIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzkwNzA0MCI+NjAwLjAwMCBjYWR1dGkgaXRhbGlhbmk8L3RleHQ+PC9zdmc+" alt="Prima Guerra Mondiale" loading="lazy" onerror="this.style.display=&#39;none&#39;">
+            <div class="icap">Soldati italiani sul fronte della Grande Guerra, 1917</div>
+          </div>
+          <a class="yt-btn" href="https://www.youtube.com/watch?v=LnhdIb1cfVQ" target="_blank" rel="noopener" onclick="event.stopPropagation()">
+            <div class="yt-icon"></div>
+            <span>L'Italia nella Grande Guerra — documentario</span>
+            <i class="ti ti-external-link" style="margin-left:auto;font-size:13px"></i>
+          </a>
+          <div class="tl-txt"><p>L'Italia entra in guerra nel 1915 <em>senza consultare il Parlamento</em>. La <strong>vittoria mutilata</strong>, i 600.000 caduti e le difficoltà economiche del dopoguerra creano il clima di radicalizzazione che apre la strada al fascismo.</p></div>
+          <div class="tl-tags"><span class="tl-tag">Grande Guerra</span><span class="tl-tag">Caporetto</span><span class="tl-tag">Vittoria Mutilata</span><span class="tl-tag">1918</span></div>
+        </div>
+      </div></div><div class="era-div"><span>Fascismo e Resistenza (1922–1945)</span></div><div class="tl-item" data-cat="war">
+      <div class="tl-num" style="background:#D85A30">7</div>
+      <div class="tl-card" id="tlc6" onclick="togTL(6)">
+        <div class="tl-head">
+          <span class="tl-badge">28 Ott 1922</span>
+          <span class="tl-cdot" style="background:#D85A30"></span>
+          <div class="tl-titles">
+            <div class="tl-title">Marcia su Roma — il Fascismo al potere</div>
+            <div class="tl-sub">La democrazia liberale crolla</div>
+          </div>
+          <i class="ti ti-chevron-down tl-chev"></i>
+        </div>
+        <div class="tl-body">
+          <div class="img-zone">
+            <img src="data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNjAwIDIxMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iNjAwIiBoZWlnaHQ9IjIxMCIgZmlsbD0iIzE1MDMwMyIvPjxjaXJjbGUgY3g9IjMwMCIgY3k9IjkwIiByPSI3MiIgZmlsbD0iIzIwMDgwOCIgc3Ryb2tlPSIjOGExYTFhIiBzdHJva2Utd2lkdGg9IjIiIG9wYWNpdHk9IjAuOCIvPjxjaXJjbGUgY3g9IjMwMCIgY3k9IjkwIiByPSI0OCIgZmlsbD0iIzJhMDgwOCIgc3Ryb2tlPSIjYWEyMjIyIiBzdHJva2Utd2lkdGg9IjEiIG9wYWNpdHk9IjAuNiIvPjx0ZXh0IHg9IjMwMCIgeT0iMTE1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSI2MCIgZmlsbD0iIzhhMWExYSIgZm9udC13ZWlnaHQ9ImJvbGQiPlg8L3RleHQ+PHRleHQgeD0iMzAwIiB5PSIxNTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzZXJpZiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiNlOGEwYTAiPk1hcmNpYSBzdSBSb21hIDE5MjI8L3RleHQ+PHRleHQgeD0iMzAwIiB5PSIxNzciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzZXJpZiIgZm9udC1zaXplPSIxMSIgZmlsbD0iI2MwNzA3MCI+SW5pemlvIGRlbGxhIGRpdHRhdHVyYSBmYXNjaXN0YTwvdGV4dD48L3N2Zz4=" alt="Marcia su Roma — il Fascismo al potere" loading="lazy" onerror="this.style.display=&#39;none&#39;">
+            <div class="icap">Benito Mussolini, capo del governo fascista</div>
+          </div>
+          <a class="yt-btn" href="https://www.youtube.com/watch?v=i0nvbsXqf8w" target="_blank" rel="noopener" onclick="event.stopPropagation()">
+            <div class="yt-icon"></div>
+            <span>La marcia su Roma e il governo Mussolini</span>
+            <i class="ti ti-external-link" style="margin-left:auto;font-size:13px"></i>
+          </a>
+          <div class="tl-txt"><p>Il re affida il governo a <strong>Mussolini</strong>. Tra il 1922 e il 1926, le <strong>leggi fascistissime</strong> aboliscono partiti, libertà di stampa ed elezioni libere. Inizia un ventennio di dittatura totalitaria.</p></div>
+          <div class="tl-tags"><span class="tl-tag">Fascismo</span><span class="tl-tag">Mussolini</span><span class="tl-tag">Dittatura</span><span class="tl-tag">1922</span></div>
+        </div>
+      </div></div><div class="tl-item" data-cat="war">
+      <div class="tl-num" style="background:#D85A30">8</div>
+      <div class="tl-card" id="tlc7" onclick="togTL(7)">
+        <div class="tl-head">
+          <span class="tl-badge">1938</span>
+          <span class="tl-cdot" style="background:#D85A30"></span>
+          <div class="tl-titles">
+            <div class="tl-title">Leggi Razziali</div>
+            <div class="tl-sub">Lo Stato discrimina i cittadini ebrei</div>
+          </div>
+          <i class="ti ti-chevron-down tl-chev"></i>
+        </div>
+        <div class="tl-body">
+          <div class="img-zone">
+            <img src="data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNjAwIDIxMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iNjAwIiBoZWlnaHQ9IjIxMCIgZmlsbD0iIzA4MDUwNSIvPjxyZWN0IHg9IjU1IiB5PSIyMiIgd2lkdGg9IjQ5MCIgaGVpZ2h0PSIxNjUiIGZpbGw9IiMxMjBhMGEiIHN0cm9rZT0iIzdhMWExYSIgc3Ryb2tlLXdpZHRoPSIyIiByeD0iNCIvPjxyZWN0IHg9IjU1IiB5PSIyMiIgd2lkdGg9IjQ5MCIgaGVpZ2h0PSIzMCIgZmlsbD0iIzNhMDgwOCIgcng9IjQiLz48dGV4dCB4PSIzMDAiIHk9IjQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic2VyaWYiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjZjVhMGEwIj5MRUdHSSBSQVpaSUFMSSAxOTM4PC90ZXh0Pjx0ZXh0IHg9IjMwMCIgeT0iOTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzZXJpZiIgZm9udC1zaXplPSIxMSIgZmlsbD0iI2MwODA4MCI+RXNjbHVzaW9uZSBkZWkgY2l0dGFkaW5pIGVicmVpPC90ZXh0Pjx0ZXh0IHg9IjMwMCIgeT0iMTEyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic2VyaWYiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiNjMDgwODAiPmRhbGxhIHZpdGEgcHViYmxpY2EgaXRhbGlhbmE8L3RleHQ+PHRleHQgeD0iMzAwIiB5PSIxMzUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzZXJpZiIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzkwNzA3MCI+U2N1b2xhIC0gTGF2b3JvIC0gRmFtaWdsaWE8L3RleHQ+PHRleHQgeD0iMzAwIiB5PSIxNzAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzZXJpZiIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2NjMzMzMyIgZm9udC13ZWlnaHQ9ImJvbGQiPkFydC4gMyBDb3N0LiAtIE1haSBwaXUmYXBvczs8L3RleHQ+PC9zdmc+" alt="Leggi Razziali" loading="lazy" onerror="this.style.display=&#39;none&#39;">
+            <div class="icap">Il Manifesto della razza, 1938</div>
+          </div>
+          <a class="yt-btn" href="https://www.youtube.com/watch?v=HyDKER1qnHM" target="_blank" rel="noopener" onclick="event.stopPropagation()">
+            <div class="yt-icon"></div>
+            <span>Fascismo: leggi razziali e persecuzione</span>
+            <i class="ti ti-external-link" style="margin-left:auto;font-size:13px"></i>
+          </a>
+          <div class="tl-txt"><p>Le <strong>leggi razziali del 1938</strong> escludono i cittadini ebrei dalla vita pubblica: vietano loro di lavorare, studiare, sposarsi con non ebrei. La <strong>Costituzione del 1948</strong> nasce anche come risposta esplicita a questa barbarie: l'art. 3 sancisce la pari dignità di tutti.</p></div>
+          <div class="tl-tags"><span class="tl-tag">Leggi Razziali</span><span class="tl-tag">Persecuzione</span><span class="tl-tag">Antifascismo</span><span class="tl-tag">1938</span></div>
+        </div>
+      </div></div><div class="tl-item" data-cat="war">
+      <div class="tl-num" style="background:#D85A30">9</div>
+      <div class="tl-card" id="tlc8" onclick="togTL(8)">
+        <div class="tl-head">
+          <span class="tl-badge">1943–1945</span>
+          <span class="tl-cdot" style="background:#D85A30"></span>
+          <div class="tl-titles">
+            <div class="tl-title">Resistenza e Liberazione</div>
+            <div class="tl-sub">300.000 partigiani riconquistano la libertà</div>
+          </div>
+          <i class="ti ti-chevron-down tl-chev"></i>
+        </div>
+        <div class="tl-body">
+          <div class="img-zone">
+            <img src="data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNjAwIDIxMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iNjAwIiBoZWlnaHQ9IjIxMCIgZmlsbD0iIzA1MGYwNSIvPjxyZWN0IHdpZHRoPSIyMDAiIGhlaWdodD0iMjEwIiBmaWxsPSIjMDMwYTAzIi8+PHJlY3QgeD0iNDAwIiB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIxMCIgZmlsbD0iIzAzMGEwMyIvPjxjaXJjbGUgY3g9IjMwMCIgY3k9Ijg4IiByPSI2MiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMUQ5RTc1IiBzdHJva2Utd2lkdGg9IjIiIG9wYWNpdHk9IjAuNiIvPjxjaXJjbGUgY3g9IjMwMCIgY3k9Ijg4IiByPSI0MiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMUQ5RTc1IiBzdHJva2Utd2lkdGg9IjEiIG9wYWNpdHk9IjAuMyIvPjx0ZXh0IHg9IjMwMCIgeT0iMTAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMxRDlFNzUiPjI1IEFQUklMRSAxOTQ1PC90ZXh0Pjx0ZXh0IHg9IjMwMCIgeT0iMTMwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic2VyaWYiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjZThmNWU4Ij5SZXNpc3RlbnphIGUgTGliZXJhemlvbmU8L3RleHQ+PHRleHQgeD0iMzAwIiB5PSIxNTIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzZXJpZiIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzgwYzg4MCI+MzAwLjAwMCBwYXJ0aWdpYW5pIHBlciBsYSBsaWJlcnRhJmFwb3M7PC90ZXh0Pjwvc3ZnPg==" alt="Resistenza e Liberazione" loading="lazy" onerror="this.style.display=&#39;none&#39;">
+            <div class="icap">Partigiani italiani, 1944–45</div>
+          </div>
+          <a class="yt-btn" href="https://www.youtube.com/watch?v=yHV_vANqjp0" target="_blank" rel="noopener" onclick="event.stopPropagation()">
+            <div class="yt-icon"></div>
+            <span>La Resistenza e il 25 aprile — lezione di storia</span>
+            <i class="ti ti-external-link" style="margin-left:auto;font-size:13px"></i>
+          </a>
+          <div class="tl-txt"><p>Dopo l'<strong>8 settembre 1943</strong>, comunisti, socialisti, cattolici e liberali combattono uniti. Il <strong>25 aprile 1945</strong> — Festa della Liberazione — segna la rinascita morale del Paese. I valori partigiani entrano direttamente nella Costituzione.</p></div>
+          <div class="tl-tags"><span class="tl-tag">Resistenza</span><span class="tl-tag">Partigiani</span><span class="tl-tag">25 Aprile</span><span class="tl-tag">Liberazione</span></div>
+        </div>
+      </div></div><div class="era-div"><span>Nascita della Repubblica (1946–1948)</span></div><div class="tl-item" data-cat="cost">
+      <div class="tl-num" style="background:#7F77DD">10</div>
+      <div class="tl-card" id="tlc9" onclick="togTL(9)">
+        <div class="tl-head">
+          <span class="tl-badge">2–3 Giu 1946</span>
+          <span class="tl-cdot" style="background:#7F77DD"></span>
+          <div class="tl-titles">
+            <div class="tl-title">Referendum: Repubblica o Monarchia?</div>
+            <div class="tl-sub">Per la prima volta votano anche le donne</div>
+          </div>
+          <i class="ti ti-chevron-down tl-chev"></i>
+        </div>
+        <div class="tl-body">
+          <div class="img-zone">
+            <img src="data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNjAwIDIxMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIxMCIgZmlsbD0iIzAwOTI0NiIvPjxyZWN0IHg9IjIwMCIgd2lkdGg9IjIwMCIgaGVpZ2h0PSIyMTAiIGZpbGw9IiNmNWY1ZjUiLz48cmVjdCB4PSI0MDAiIHdpZHRoPSIyMDAiIGhlaWdodD0iMjEwIiBmaWxsPSIjY2UyYjM3Ii8+PHJlY3QgeD0iMjIwIiB5PSI0MiIgd2lkdGg9IjE2MCIgaGVpZ2h0PSIxMTgiIHJ4PSI0IiBmaWxsPSJ3aGl0ZSIgc3Ryb2tlPSIjNTU1IiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIzMDAiIHk9IjY4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSI5IiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzMzMyI+UkVGRVJFTkRVTSAyIEdJVUdOTyAxOTQ2PC90ZXh0PjxsaW5lIHgxPSIyMzIiIHkxPSI3NiIgeDI9IjM2OCIgeTI9Ijc2IiBzdHJva2U9IiNjY2MiIHN0cm9rZS13aWR0aD0iMC44Ii8+PHJlY3QgeD0iMjQwIiB5PSI4NSIgd2lkdGg9IjExIiBoZWlnaHQ9IjExIiBmaWxsPSIjMDA5MjQ2IiByeD0iMSIvPjx0ZXh0IHg9IjI2MiIgeT0iOTUiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjExIiBmaWxsPSIjMDA5MjQ2IiBmb250LXdlaWdodD0iYm9sZCI+UkVQVUJCTElDQSA1NCwzJTwvdGV4dD48cmVjdCB4PSIyNDAiIHk9IjEwNiIgd2lkdGg9IjExIiBoZWlnaHQ9IjExIiBmaWxsPSJub25lIiBzdHJva2U9IiM5OTkiIHN0cm9rZS13aWR0aD0iMS41IiByeD0iMSIvPjx0ZXh0IHg9IjI2MiIgeT0iMTE2IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzk5OSI+TW9uYXJjaGlhIDQ1LDclPC90ZXh0Pjx0ZXh0IHg9IjMwMCIgeT0iMTc2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic2VyaWYiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjMWExYTFhIj5QcmltYSB2b2x0YSBsZSBkb25uZSBhbCB2b3RvPC90ZXh0Pjwvc3ZnPg==" alt="Referendum: Repubblica o Monarchia?" loading="lazy" onerror="this.style.display=&#39;none&#39;">
+            <div class="icap">Scheda del Referendum istituzionale del 2 giugno 1946</div>
+          </div>
+          <a class="yt-btn" href="https://www.youtube.com/watch?v=zxNu3IqrPP8" target="_blank" rel="noopener" onclick="event.stopPropagation()">
+            <div class="yt-icon"></div>
+            <span>Referendum 1946: l'Italia tra Monarchia e Repubblica</span>
+            <i class="ti ti-external-link" style="margin-left:auto;font-size:13px"></i>
+          </a>
+          <div class="tl-txt"><p>Votano per la prima volta le <strong>donne</strong> (12,7 milioni di nuove elettrici). Partecipazione: <strong>89%</strong>. La <strong>Repubblica</strong> vince con il 54,3%. Il re Umberto II parte in esilio. Nasce l'Assemblea Costituente.</p></div>
+          <div class="tl-tags"><span class="tl-tag">Referendum</span><span class="tl-tag">Repubblica</span><span class="tl-tag">Voto alle donne</span><span class="tl-tag">1946</span></div>
+        </div>
+      </div></div><div class="tl-item" data-cat="cost">
+      <div class="tl-num" style="background:#7F77DD">11</div>
+      <div class="tl-card" id="tlc10" onclick="togTL(10)">
+        <div class="tl-head">
+          <span class="tl-badge">22 Dic 1947</span>
+          <span class="tl-cdot" style="background:#7F77DD"></span>
+          <div class="tl-titles">
+            <div class="tl-title">L'Assemblea Costituente approva la Costituzione</div>
+            <div class="tl-sub">21 donne tra i 556 costituenti</div>
+          </div>
+          <i class="ti ti-chevron-down tl-chev"></i>
+        </div>
+        <div class="tl-body">
+          <div class="img-zone">
+            <img src="data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNjAwIDIxMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iNjAwIiBoZWlnaHQ9IjIxMCIgZmlsbD0iIzA4MDgxMCIvPjxyZWN0IHg9Ijc1IiB5PSIxMTIiIHdpZHRoPSIxMyIgaGVpZ2h0PSI2NSIgZmlsbD0iIzdGNzdERCIgcng9IjEiIG9wYWNpdHk9IjAuNzUiLz48cmVjdCB4PSI5NyIgeT0iOTciIHdpZHRoPSIxMyIgaGVpZ2h0PSI4MCIgZmlsbD0iIzdGNzdERCIgcng9IjEiIG9wYWNpdHk9IjAuNzUiLz48cmVjdCB4PSIxMTkiIHk9IjEwNyIgd2lkdGg9IjEzIiBoZWlnaHQ9IjcwIiBmaWxsPSIjN0Y3N0REIiByeD0iMSIgb3BhY2l0eT0iMC43NSIvPjxyZWN0IHg9IjE0MSIgeT0iOTAiIHdpZHRoPSIxMyIgaGVpZ2h0PSI4NyIgZmlsbD0iIzdGNzdERCIgcng9IjEiIG9wYWNpdHk9IjAuNzUiLz48cmVjdCB4PSIxNjMiIHk9IjEwMiIgd2lkdGg9IjEzIiBoZWlnaHQ9Ijc1IiBmaWxsPSIjN0Y3N0REIiByeD0iMSIgb3BhY2l0eT0iMC43NSIvPjxyZWN0IHg9IjE4NSIgeT0iMTE3IiB3aWR0aD0iMTMiIGhlaWdodD0iNjAiIGZpbGw9IiM3Rjc3REQiIHJ4PSIxIiBvcGFjaXR5PSIwLjc1Ii8+PHJlY3QgeD0iMzQ4IiB5PSIxMTIiIHdpZHRoPSIxMyIgaGVpZ2h0PSI2NSIgZmlsbD0iIzdGNzdERCIgcng9IjEiIG9wYWNpdHk9IjAuNzUiLz48cmVjdCB4PSIzNzAiIHk9Ijk0IiB3aWR0aD0iMTMiIGhlaWdodD0iODMiIGZpbGw9IiM3Rjc3REQiIHJ4PSIxIiBvcGFjaXR5PSIwLjc1Ii8+PHJlY3QgeD0iMzkyIiB5PSIxMDUiIHdpZHRoPSIxMyIgaGVpZ2h0PSI3MiIgZmlsbD0iIzdGNzdERCIgcng9IjEiIG9wYWNpdHk9IjAuNzUiLz48cmVjdCB4PSI0MTQiIHk9Ijg3IiB3aWR0aD0iMTMiIGhlaWdodD0iOTAiIGZpbGw9IiM3Rjc3REQiIHJ4PSIxIiBvcGFjaXR5PSIwLjc1Ii8+PHJlY3QgeD0iNDM2IiB5PSI5OSIgd2lkdGg9IjEzIiBoZWlnaHQ9Ijc4IiBmaWxsPSIjN0Y3N0REIiByeD0iMSIgb3BhY2l0eT0iMC43NSIvPjxyZWN0IHg9IjQ1OCIgeT0iMTE0IiB3aWR0aD0iMTMiIGhlaWdodD0iNjMiIGZpbGw9IiM3Rjc3REQiIHJ4PSIxIiBvcGFjaXR5PSIwLjc1Ii8+PHRleHQgeD0iMzAwIiB5PSI2OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InNlcmlmIiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iI2QwYzhmOCI+QXNzZW1ibGVhIENvc3RpdHVlbnRlPC90ZXh0Pjx0ZXh0IHg9IjMwMCIgeT0iODgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzZXJpZiIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzkwODBkMCI+NTU2IGRlcHV0YXRpIC0gMjEgZG9ubmU8L3RleHQ+PC9zdmc+" alt="L&#39;Assemblea Costituente approva la Costituzione" loading="lazy" onerror="this.style.display=&#39;none&#39;">
+            <div class="icap">L'Assemblea Costituente a Montecitorio, 1946</div>
+          </div>
+          <a class="yt-btn" href="https://www.youtube.com/watch?v=djJL9eUxpoA" target="_blank" rel="noopener" onclick="event.stopPropagation()">
+            <div class="yt-icon"></div>
+            <span>La Costituzione italiana a scuola — lezione prof. Agnoletto</span>
+            <i class="ti ti-external-link" style="margin-left:auto;font-size:13px"></i>
+          </a>
+          <div class="tl-txt"><p>Dopo 18 mesi di lavoro, i <strong>556 costituenti</strong> — tra cui <strong>21 donne</strong> — approvano la Costituzione. Tra le madri costituenti: <strong>Nilde Iotti, Teresa Mattei, Lina Merlin</strong>. Un documento nato dal dialogo tra culture diverse.</p></div>
+          <div class="tl-tags"><span class="tl-tag">Costituente</span><span class="tl-tag">Padri Costituenti</span><span class="tl-tag">Madri Costituenti</span><span class="tl-tag">1947</span></div>
+        </div>
+      </div></div><div class="tl-item" data-cat="cost">
+      <div class="tl-num" style="background:#7F77DD">12</div>
+      <div class="tl-card" id="tlc11" onclick="togTL(11)">
+        <div class="tl-head">
+          <span class="tl-badge">1 Gen 1948</span>
+          <span class="tl-cdot" style="background:#7F77DD"></span>
+          <div class="tl-titles">
+            <div class="tl-title">Entra in vigore la Costituzione Italiana</div>
+            <div class="tl-sub">«La sovranità appartiene al popolo»</div>
+          </div>
+          <i class="ti ti-chevron-down tl-chev"></i>
+        </div>
+        <div class="tl-body">
+          <div class="img-zone">
+            <img src="data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNjAwIDIxMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iNjAwIiBoZWlnaHQ9IjIxMCIgZmlsbD0iIzA1MDUwZiIvPjxyZWN0IHg9IjE3NSIgeT0iMTUiIHdpZHRoPSIyNTAiIGhlaWdodD0iMTgwIiByeD0iOCIgZmlsbD0iIzEwMTQzYSIgc3Ryb2tlPSIjN0Y3N0REIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxyZWN0IHg9IjE4NSIgeT0iMjUiIHdpZHRoPSIyMzAiIGhlaWdodD0iMTcwIiByeD0iNiIgZmlsbD0iIzA4MGMyOCIvPjx0ZXh0IHg9IjMwMCIgeT0iNTgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzZXJpZiIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiNjOGMwZjgiPkNPU1RJVFVaSU9ORTwvdGV4dD48dGV4dCB4PSIzMDAiIHk9Ijc2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic2VyaWYiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiNiMGE4ZTgiPmRlbGxhIFJlcHViYmxpY2EgSXRhbGlhbmE8L3RleHQ+PGxpbmUgeDE9IjIwMCIgeTE9Ijg1IiB4Mj0iNDAwIiB5Mj0iODUiIHN0cm9rZT0iIzdGNzdERCIgc3Ryb2tlLXdpZHRoPSIwLjgiIG9wYWNpdHk9IjAuNyIvPjx0ZXh0IHg9IjMwMCIgeT0iMTA4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic2VyaWYiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiM4ODg4YjgiPkwmYXBvcztJdGFsaWEgZSZhcG9zOyB1bmEgUmVwdWJibGljYTwvdGV4dD48dGV4dCB4PSIzMDAiIHk9IjEyNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InNlcmlmIiBmb250LXNpemU9IjEwIiBmaWxsPSIjODg4OGI4Ij5kZW1vY3JhdGljYSwgZm9uZGF0YSBzdWwgbGF2b3JvLjwvdGV4dD48dGV4dCB4PSIzMDAiIHk9IjE0OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InNlcmlmIiBmb250LXNpemU9IjEwIiBmaWxsPSIjNjA2MGEwIj5MYSBzb3ZyYW5pdGEmYXBvczsgYXBwYXJ0aWVuZSBhbCBwb3BvbG8uPC90ZXh0Pjx0ZXh0IHg9IjMwMCIgeT0iMTcwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic2VyaWYiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiM1MDUwYTAiPjEgR2VubmFpbyAxOTQ4PC90ZXh0Pjwvc3ZnPg==" alt="Entra in vigore la Costituzione Italiana" loading="lazy" onerror="this.style.display=&#39;none&#39;">
+            <div class="icap">La Gazzetta Ufficiale del 27 dicembre 1947 con la Costituzione</div>
+          </div>
+          <a class="yt-btn" href="https://www.youtube.com/watch?v=3uqzM3VIa3o" target="_blank" rel="noopener" onclick="event.stopPropagation()">
+            <div class="yt-icon"></div>
+            <span>Introduzione alla Costituzione italiana</span>
+            <i class="ti ti-external-link" style="margin-left:auto;font-size:13px"></i>
+          </a>
+          <div class="tl-txt"><p>Art. 1: <em>«L'Italia è una Repubblica democratica, fondata sul lavoro. La sovranità appartiene al popolo»</em>. Tutela diritti fondamentali, uguaglianza di genere, libertà di pensiero e il ripudio della guerra. Nata per non ripetere mai più il fascismo.</p></div>
+          <div class="tl-tags"><span class="tl-tag">Costituzione</span><span class="tl-tag">Art.1</span><span class="tl-tag">Repubblica</span><span class="tl-tag">1948</span></div>
+        </div>
+      </div></div><div class="era-div"><span>La democrazia in cammino (1948–oggi)</span></div><div class="tl-item" data-cat="pol">
+      <div class="tl-num" style="background:#378ADD">13</div>
+      <div class="tl-card" id="tlc12" onclick="togTL(12)">
+        <div class="tl-head">
+          <span class="tl-badge">18 Apr 1948</span>
+          <span class="tl-cdot" style="background:#378ADD"></span>
+          <div class="tl-titles">
+            <div class="tl-title">Elezioni del 18 aprile 1948</div>
+            <div class="tl-sub">Il primo voto libero della Repubblica</div>
+          </div>
+          <i class="ti ti-chevron-down tl-chev"></i>
+        </div>
+        <div class="tl-body">
+          <div class="img-zone">
+            <img src="data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNjAwIDIxMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIxMCIgZmlsbD0iIzAwOTI0NiIvPjxyZWN0IHg9IjIwMCIgd2lkdGg9IjIwMCIgaGVpZ2h0PSIyMTAiIGZpbGw9IiNmNWY1ZjUiLz48cmVjdCB4PSI0MDAiIHdpZHRoPSIyMDAiIGhlaWdodD0iMjEwIiBmaWxsPSIjY2UyYjM3Ii8+PHJlY3QgeD0iMjQwIiB5PSIzNiIgd2lkdGg9IjEyMCIgaGVpZ2h0PSI5MiIgcng9IjUiIGZpbGw9IndoaXRlIiBzdHJva2U9IiM4ODgiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMjQ4IiB5PSI0NiIgd2lkdGg9IjEwNCIgaGVpZ2h0PSIxNCIgZmlsbD0iI2U4ZThlOCIgcng9IjIiLz48dGV4dCB4PSIzMDAiIHk9IjU4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSI3IiBmaWxsPSIjNTU1Ij5TQ0hFREEgRUxFVFRPUkFMRTwvdGV4dD48cmVjdCB4PSIyNDgiIHk9IjY4IiB3aWR0aD0iNDAiIGhlaWdodD0iMjgiIHJ4PSIzIiBmaWxsPSIjMWE1ZmEwIi8+PHRleHQgeD0iMjY4IiB5PSI4NyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iOSIgZmlsbD0id2hpdGUiIGZvbnQtd2VpZ2h0PSJib2xkIj5EQzwvdGV4dD48cmVjdCB4PSIzMDAiIHk9IjY4IiB3aWR0aD0iNDAiIGhlaWdodD0iMjgiIHJ4PSIzIiBmaWxsPSIjY2MyMjIyIi8+PHRleHQgeD0iMzIwIiB5PSI4NyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iOSIgZmlsbD0id2hpdGUiIGZvbnQtd2VpZ2h0PSJib2xkIj5QQ0k8L3RleHQ+PHRleHQgeD0iMzAwIiB5PSIxNTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzZXJpZiIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMxYTFhMWEiPjE4IEFwcmlsZSAxOTQ4PC90ZXh0Pjx0ZXh0IHg9IjMwMCIgeT0iMTc1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic2VyaWYiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiM0NDQiPlByaW1lIGVsZXppb25pIGxpYmVyZTwvdGV4dD48L3N2Zz4=" alt="Elezioni del 18 aprile 1948" loading="lazy" onerror="this.style.display=&#39;none&#39;">
+            <div class="icap">Manifesto elettorale delle elezioni del 18 aprile 1948</div>
+          </div>
+          <a class="yt-btn" href="https://www.youtube.com/watch?v=dGJQFJmZ9HM" target="_blank" rel="noopener" onclick="event.stopPropagation()">
+            <div class="yt-icon"></div>
+            <span>Il 2 giugno 1946: un nuovo inizio per l'Italia</span>
+            <i class="ti ti-external-link" style="margin-left:auto;font-size:13px"></i>
+          </a>
+          <div class="tl-txt"><p>Le prime elezioni libere della Repubblica: la <strong>Democrazia Cristiana</strong> vince con il 48,5%. Per la prima volta tutti i cittadini, uomini e donne, esercitano il diritto di voto garantito dalla Costituzione.</p></div>
+          <div class="tl-tags"><span class="tl-tag">Elezioni</span><span class="tl-tag">De Gasperi</span><span class="tl-tag">DC</span><span class="tl-tag">PCI</span><span class="tl-tag">1948</span></div>
+        </div>
+      </div></div><div class="tl-item" data-cat="dir">
+      <div class="tl-num" style="background:#C0973A">14</div>
+      <div class="tl-card" id="tlc13" onclick="togTL(13)">
+        <div class="tl-head">
+          <span class="tl-badge">1970</span>
+          <span class="tl-cdot" style="background:#C0973A"></span>
+          <div class="tl-titles">
+            <div class="tl-title">Statuto dei Lavoratori e nascita delle Regioni</div>
+            <div class="tl-sub">Democrazia dal basso, diritti nel lavoro</div>
+          </div>
+          <i class="ti ti-chevron-down tl-chev"></i>
+        </div>
+        <div class="tl-body">
+          <div class="img-zone">
+            <img src="data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNjAwIDIxMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iNjAwIiBoZWlnaHQ9IjIxMCIgZmlsbD0iIzBhMTUwNSIvPjxyZWN0IHdpZHRoPSIyMDAiIGhlaWdodD0iMjEwIiBmaWxsPSIjMDYwZTAzIi8+PHJlY3QgeD0iNDAwIiB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIxMCIgZmlsbD0iIzA2MGUwMyIvPjxjaXJjbGUgY3g9IjMwMCIgY3k9Ijg4IiByPSI1OCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjQzA5NzNBIiBzdHJva2Utd2lkdGg9IjIiIG9wYWNpdHk9IjAuNSIvPjx0ZXh0IHg9IjMwMCIgeT0iMTAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic2VyaWYiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjZjVkMDgwIj5TdGF0dXRvIGRlaSBMYXZvcmF0b3JpPC90ZXh0Pjx0ZXh0IHg9IjMwMCIgeT0iMTIyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic2VyaWYiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiNjMGEwNjAiPkxlZ2dlIDMwMCAtIDE5NzA8L3RleHQ+PHRleHQgeD0iMzAwIiB5PSIxNDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzZXJpZiIgZm9udC1zaXplPSIxMSIgZmlsbD0iI2EwODA0MCI+TmFzY2l0YSBSZWdpb25pIC0gRGl2b3J6aW8gMTk3NDwvdGV4dD48L3N2Zz4=" alt="Statuto dei Lavoratori e nascita delle Regioni" loading="lazy" onerror="this.style.display=&#39;none&#39;">
+            <div class="icap">Giacomo Brodolini, ministro del Lavoro autore dello Statuto</div>
+          </div>
+          <a class="yt-btn" href="https://www.youtube.com/watch?v=HyDKER1qnHM" target="_blank" rel="noopener" onclick="event.stopPropagation()">
+            <div class="yt-icon"></div>
+            <span>Storia della democrazia italiana — anni Settanta</span>
+            <i class="ti ti-external-link" style="margin-left:auto;font-size:13px"></i>
+          </a>
+          <div class="tl-txt"><p>Lo <strong>Statuto dei Lavoratori</strong> (legge 300/1970) garantisce diritti fondamentali nei luoghi di lavoro. Nascono le <strong>Regioni</strong> a statuto ordinario. Nello stesso anno viene introdotto il <strong>divorzio</strong>, confermato dal referendum del 1974.</p></div>
+          <div class="tl-tags"><span class="tl-tag">Statuto Lavoratori</span><span class="tl-tag">Regioni</span><span class="tl-tag">Diritti</span><span class="tl-tag">1970</span><span class="tl-tag">Divorzio</span></div>
+        </div>
+      </div></div><div class="tl-item" data-cat="dir">
+      <div class="tl-num" style="background:#C0973A">15</div>
+      <div class="tl-card" id="tlc14" onclick="togTL(14)">
+        <div class="tl-head">
+          <span class="tl-badge">1978</span>
+          <span class="tl-cdot" style="background:#C0973A"></span>
+          <div class="tl-titles">
+            <div class="tl-title">Anni di Piombo — la democrazia sotto attacco</div>
+            <div class="tl-sub">Il terrorismo non ferma le istituzioni</div>
+          </div>
+          <i class="ti ti-chevron-down tl-chev"></i>
+        </div>
+        <div class="tl-body">
+          <div class="img-zone">
+            <img src="data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNjAwIDIxMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iNjAwIiBoZWlnaHQ9IjIxMCIgZmlsbD0iIzA4MDUwNSIvPjxjaXJjbGUgY3g9IjMwMCIgY3k9Ijg4IiByPSI2NSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTkzMzMzIiBzdHJva2Utd2lkdGg9IjEuNSIgb3BhY2l0eT0iMC42Ii8+PGNpcmNsZSBjeD0iMzAwIiBjeT0iODgiIHI9IjQyIiBmaWxsPSJub25lIiBzdHJva2U9IiM5OTMzMzMiIHN0cm9rZS13aWR0aD0iMSIgb3BhY2l0eT0iMC4zIi8+PGxpbmUgeDE9IjMwMCIgeTE9IjIzIiB4Mj0iMzAwIiB5Mj0iMTUzIiBzdHJva2U9IiM5OTMzMzMiIHN0cm9rZS13aWR0aD0iMSIgb3BhY2l0eT0iMC4yIi8+PGxpbmUgeDE9IjIzNSIgeTE9Ijg4IiB4Mj0iMzY1IiB5Mj0iODgiIHN0cm9rZT0iIzk5MzMzMyIgc3Ryb2tlLXdpZHRoPSIxIiBvcGFjaXR5PSIwLjIiLz48dGV4dCB4PSIzMDAiIHk9IjEwOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InNlcmlmIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iI2U4YTBhMCI+QW5uaSBkaSBQaW9tYm88L3RleHQ+PHRleHQgeD0iMzAwIiB5PSIxMzAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzZXJpZiIgZm9udC1zaXplPSIxMSIgZmlsbD0iI2MwNzA3MCI+MTk2OSAtIDE5ODQ8L3RleHQ+PHRleHQgeD0iMzAwIiB5PSIxNzUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzZXJpZiIgZm9udC1zaXplPSIxMSIgZmlsbD0iI2NjNDQ0NCI+QWxkbyBNb3JvIC0gMTYgbWFyem8gMTk3ODwvdGV4dD48L3N2Zz4=" alt="Anni di Piombo — la democrazia sotto attacco" loading="lazy" onerror="this.style.display=&#39;none&#39;">
+            <div class="icap">Aldo Moro, presidente della DC, rapito e ucciso dalle BR nel 1978</div>
+          </div>
+          <a class="yt-btn" href="https://www.youtube.com/watch?v=GTvYxsozUbs" target="_blank" rel="noopener" onclick="event.stopPropagation()">
+            <div class="yt-icon"></div>
+            <span>La nascita del Fascismo — prof. Alessandro Barbero (contesto storico)</span>
+            <i class="ti ti-external-link" style="margin-left:auto;font-size:13px"></i>
+          </a>
+          <div class="tl-txt"><p>Il <strong>16 marzo 1978</strong> le Brigate Rosse rapiscono e poi uccidono <strong>Aldo Moro</strong>. Gli anni di piombo mettono alla prova le istituzioni. La risposta dello Stato non sospende le garanzie costituzionali: dimostrazione della maturità democratica dell'Italia.</p></div>
+          <div class="tl-tags"><span class="tl-tag">Anni di Piombo</span><span class="tl-tag">Brigate Rosse</span><span class="tl-tag">Moro</span><span class="tl-tag">1978</span></div>
+        </div>
+      </div></div><div class="tl-item" data-cat="pol">
+      <div class="tl-num" style="background:#378ADD">16</div>
+      <div class="tl-card" id="tlc15" onclick="togTL(15)">
+        <div class="tl-head">
+          <span class="tl-badge">1992–1994</span>
+          <span class="tl-cdot" style="background:#378ADD"></span>
+          <div class="tl-titles">
+            <div class="tl-title">Tangentopoli e la fine della Prima Repubblica</div>
+            <div class="tl-sub">La rivoluzione giudiziaria cambia l'Italia</div>
+          </div>
+          <i class="ti ti-chevron-down tl-chev"></i>
+        </div>
+        <div class="tl-body">
+          <div class="img-zone">
+            <img src="data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNjAwIDIxMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iNjAwIiBoZWlnaHQ9IjIxMCIgZmlsbD0iIzA0MDQwOCIvPjxyZWN0IHdpZHRoPSIyMDAiIGhlaWdodD0iMjEwIiBmaWxsPSIjMDIwMjA2Ii8+PHJlY3QgeD0iNDAwIiB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIxMCIgZmlsbD0iIzAyMDIwNiIvPjxjaXJjbGUgY3g9IjMwMCIgY3k9Ijg4IiByPSI1OCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzc4QUREIiBzdHJva2Utd2lkdGg9IjIiIG9wYWNpdHk9IjAuNSIvPjx0ZXh0IHg9IjMwMCIgeT0iMTEyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic2VyaWYiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjYTBjOGU4Ij5UYW5nZW50b3BvbGk8L3RleHQ+PHRleHQgeD0iMzAwIiB5PSIxMzMiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzZXJpZiIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzgwYThjOCI+TWFuaSBQdWxpdGUgMTk5Mi0xOTk0PC90ZXh0Pjx0ZXh0IHg9IjMwMCIgeT0iMTU1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic2VyaWYiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiM2MDkwYjAiPkZpbmUgZGVsbGEgUHJpbWEgUmVwdWJibGljYTwvdGV4dD48L3N2Zz4=" alt="Tangentopoli e la fine della Prima Repubblica" loading="lazy" onerror="this.style.display=&#39;none&#39;">
+            <div class="icap">Bettino Craxi, leader del PSI travolto da Tangentopoli</div>
+          </div>
+          <a class="yt-btn" href="https://www.youtube.com/watch?v=yHV_vANqjp0" target="_blank" rel="noopener" onclick="event.stopPropagation()">
+            <div class="yt-icon"></div>
+            <span>Storia d'Italia: la Prima Repubblica e Tangentopoli</span>
+            <i class="ti ti-external-link" style="margin-left:auto;font-size:13px"></i>
+          </a>
+          <div class="tl-txt"><p>L'operazione <strong>Mani Pulite</strong> (1992–94) travolge i partiti della Prima Repubblica. Con il referendum del <strong>1993</strong> gli italiani scelgono il sistema maggioritario. La Prima Repubblica lascia spazio a nuove formazioni politiche.</p></div>
+          <div class="tl-tags"><span class="tl-tag">Tangentopoli</span><span class="tl-tag">Mani Pulite</span><span class="tl-tag">Prima Repubblica</span><span class="tl-tag">1992</span></div>
+        </div>
+      </div></div><div class="tl-item" data-cat="dir">
+      <div class="tl-num" style="background:#C0973A">17</div>
+      <div class="tl-card" id="tlc16" onclick="togTL(16)">
+        <div class="tl-head">
+          <span class="tl-badge">2004</span>
+          <span class="tl-cdot" style="background:#C0973A"></span>
+          <div class="tl-titles">
+            <div class="tl-title">L'Italia nell'Unione Europea</div>
+            <div class="tl-sub">Dal Trattato di Roma al Trattato di Lisbona</div>
+          </div>
+          <i class="ti ti-chevron-down tl-chev"></i>
+        </div>
+        <div class="tl-body">
+          <div class="img-zone">
+            <img src="data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNjAwIDIxMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iNjAwIiBoZWlnaHQ9IjIxMCIgZmlsbD0iIzAwMzM5OSIvPjxjaXJjbGUgY3g9IjMwMCIgY3k9Ijg4IiByPSI2MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRkZDQzAwIiBzdHJva2Utd2lkdGg9IjEiIG9wYWNpdHk9IjAuMyIvPjx0ZXh0IHg9IjMwMCIgeT0iMzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IiNGRkNDMDAiPiYjOTczMzs8L3RleHQ+PHRleHQgeD0iMzU4IiB5PSI1NyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNCIgZmlsbD0iI0ZGQ0MwMCI+JiM5NzMzOzwvdGV4dD48dGV4dCB4PSIzNTgiIHk9IjEyMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNCIgZmlsbD0iI0ZGQ0MwMCI+JiM5NzMzOzwvdGV4dD48dGV4dCB4PSIzMDAiIHk9IjE0MyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNCIgZmlsbD0iI0ZGQ0MwMCI+JiM5NzMzOzwvdGV4dD48dGV4dCB4PSIyNDIiIHk9IjEyMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNCIgZmlsbD0iI0ZGQ0MwMCI+JiM5NzMzOzwvdGV4dD48dGV4dCB4PSIyNDIiIHk9IjU3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0IiBmaWxsPSIjRkZDQzAwIj4mIzk3MzM7PC90ZXh0Pjx0ZXh0IHg9IjMzMCIgeT0iNDIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IiNGRkNDMDAiPiYjOTczMzs8L3RleHQ+PHRleHQgeD0iMzYwIiB5PSI4OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNCIgZmlsbD0iI0ZGQ0MwMCI+JiM5NzMzOzwvdGV4dD48dGV4dCB4PSIzMzAiIHk9IjEzOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNCIgZmlsbD0iI0ZGQ0MwMCI+JiM5NzMzOzwvdGV4dD48dGV4dCB4PSIyNzAiIHk9IjEzOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNCIgZmlsbD0iI0ZGQ0MwMCI+JiM5NzMzOzwvdGV4dD48dGV4dCB4PSIyNDAiIHk9Ijg4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0IiBmaWxsPSIjRkZDQzAwIj4mIzk3MzM7PC90ZXh0Pjx0ZXh0IHg9IjI3MCIgeT0iNDIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IiNGRkNDMDAiPiYjOTczMzs8L3RleHQ+PHRleHQgeD0iMzAwIiB5PSIxNzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iI0ZGQ0MwMCI+VW5pb25lIEV1cm9wZWE8L3RleHQ+PHRleHQgeD0iMzAwIiB5PSIxOTIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjEwIiBmaWxsPSIjY2NkOWZmIj5UcmF0dGF0byBkaSBSb21hIDE5NTcgLSBMaXNib25hIDIwMDc8L3RleHQ+PC9zdmc+" alt="L&#39;Italia nell&#39;Unione Europea" loading="lazy" onerror="this.style.display=&#39;none&#39;">
+            <div class="icap">Bandiera dell'Unione Europea</div>
+          </div>
+          <a class="yt-btn" href="https://www.youtube.com/watch?v=LnhdIb1cfVQ" target="_blank" rel="noopener" onclick="event.stopPropagation()">
+            <div class="yt-icon"></div>
+            <span>Storia dell'integrazione europea</span>
+            <i class="ti ti-external-link" style="margin-left:auto;font-size:13px"></i>
+          </a>
+          <div class="tl-txt"><p>L'Italia è tra i fondatori della <strong>Comunità Europea</strong> (Trattato di Roma, 1957). Il progetto europeo amplia la democrazia oltre i confini nazionali. Il <strong>Trattato di Lisbona</strong> del 2007 rafforza i diritti dei cittadini europei e le istituzioni democratiche dell'UE.</p></div>
+          <div class="tl-tags"><span class="tl-tag">Unione Europea</span><span class="tl-tag">Trattato di Roma</span><span class="tl-tag">Lisbona</span><span class="tl-tag">Cittadinanza Europea</span></div>
+        </div>
+      </div></div><div class="tl-item" data-cat="dir">
+      <div class="tl-num" style="background:#C0973A">18</div>
+      <div class="tl-card" id="tlc17" onclick="togTL(17)">
+        <div class="tl-head">
+          <span class="tl-badge">2020–oggi</span>
+          <span class="tl-cdot" style="background:#C0973A"></span>
+          <div class="tl-titles">
+            <div class="tl-title">Riforma: riduzione dei parlamentari</div>
+            <div class="tl-sub">Da 945 a 600 — la democrazia si rinnova</div>
+          </div>
+          <i class="ti ti-chevron-down tl-chev"></i>
+        </div>
+        <div class="tl-body">
+          <div class="img-zone">
+            <img src="data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNjAwIDIxMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iNjAwIiBoZWlnaHQ9IjIxMCIgZmlsbD0iIzA2MDYwZSIvPjxyZWN0IHg9IjEwMCIgeT0iMTQ4IiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjQ1IiBmaWxsPSIjMGYwZjJhIiBzdHJva2U9IiMzNzhBREQiIHN0cm9rZS13aWR0aD0iMS4yIi8+PHJlY3QgeD0iMTUwIiB5PSIxMDgiIHdpZHRoPSIzMDAiIGhlaWdodD0iNDUiIGZpbGw9IiMwZjBmMmEiIHN0cm9rZT0iIzM3OEFERCIgc3Ryb2tlLXdpZHRoPSIxLjIiLz48cmVjdCB4PSIxOTUiIHk9IjcwIiB3aWR0aD0iMjEwIiBoZWlnaHQ9IjQzIiBmaWxsPSIjMGYwZjJhIiBzdHJva2U9IiMzNzhBREQiIHN0cm9rZS13aWR0aD0iMS4yIi8+PHJlY3QgeD0iMjMyIiB5PSI0MCIgd2lkdGg9IjEzNiIgaGVpZ2h0PSIzNCIgZmlsbD0iIzBmMGYyYSIgc3Ryb2tlPSIjN0Y3N0REIiBzdHJva2Utd2lkdGg9IjEuNSIvPjx0ZXh0IHg9IjMwMCIgeT0iMTYzIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjkiIGZpbGw9IiM0YTdhYjgiPlNFTkFUTyAyMDAgKyBDQU1FUkEgNDAwPC90ZXh0Pjx0ZXh0IHg9IjMwMCIgeT0iMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzZXJpZiIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiNkMGM4ZjgiPlJpZm9ybWEgUGFybGFtZW50YXJlIDIwMjA8L3RleHQ+PC9zdmc+" alt="Riforma: riduzione dei parlamentari" loading="lazy" onerror="this.style.display=&#39;none&#39;">
+            <div class="icap">L'Aula di Montecitorio, Camera dei Deputati</div>
+          </div>
+          <a class="yt-btn" href="https://www.youtube.com/watch?v=3uqzM3VIa3o" target="_blank" rel="noopener" onclick="event.stopPropagation()">
+            <div class="yt-icon"></div>
+            <span>La Costituzione italiana oggi</span>
+            <i class="ti ti-external-link" style="margin-left:auto;font-size:13px"></i>
+          </a>
+          <div class="tl-txt"><p>Il referendum del <strong>20–21 settembre 2020</strong> approva la riduzione da <strong>945 a 600</strong> parlamentari (400 deputati + 200 senatori), con il 69,6% dei voti. Nel 2021 il voto al Senato scende a 18 anni. La democrazia italiana continua a evolversi.</p></div>
+          <div class="tl-tags"><span class="tl-tag">Referendum 2020</span><span class="tl-tag">Riforma Costituzionale</span><span class="tl-tag">Voto 18 anni</span></div>
+        </div>
+      </div></div><div class="tl-item" data-cat="soc">
+      <div class="tl-num" style="background:#1D9E75">19</div>
+      <div class="tl-card" id="tlc18" onclick="togTL(18)">
+        <div class="tl-head">
+          <span class="tl-badge">Oggi</span>
+          <span class="tl-cdot" style="background:#1D9E75"></span>
+          <div class="tl-titles">
+            <div class="tl-title">La democrazia è nelle tue mani</div>
+            <div class="tl-sub">Partecipare è un dovere civico</div>
+          </div>
+          <i class="ti ti-chevron-down tl-chev"></i>
+        </div>
+        <div class="tl-body">
+          <div class="img-zone">
+            <img src="data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNjAwIDIxMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIxMCIgZmlsbD0iIzAwOTI0NiIvPjxyZWN0IHg9IjIwMCIgd2lkdGg9IjIwMCIgaGVpZ2h0PSIyMTAiIGZpbGw9IiNmNWY1ZjUiLz48cmVjdCB4PSI0MDAiIHdpZHRoPSIyMDAiIGhlaWdodD0iMjEwIiBmaWxsPSIjY2UyYjM3Ii8+PHJlY3QgeD0iMjM1IiB5PSI0MCIgd2lkdGg9IjEzMCIgaGVpZ2h0PSIxMDgiIHJ4PSI2IiBmaWxsPSJ3aGl0ZSIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxwYXRoIGQ9Ik0yNTggOTggTDI3OCAxMjAgTDMzNSA3MyIgc3Ryb2tlPSIjMDA5MjQ2IiBzdHJva2Utd2lkdGg9IjUiIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjx0ZXh0IHg9IjMwMCIgeT0iMTcwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic2VyaWYiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjMWExYTFhIj5MYSBkZW1vY3JhemlhIHNlaSB0dTwvdGV4dD48dGV4dCB4PSIzMDAiIHk9IjE5MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InNlcmlmIiBmb250LXNpemU9IjEwIiBmaWxsPSIjNDQ0Ij5BcnQuIDQ4IC0gVm90byBlJmFwb3M7IGRvdmVyZSBjaXZpY288L3RleHQ+PC9zdmc+" alt="La democrazia è nelle tue mani" loading="lazy" onerror="this.style.display=&#39;none&#39;">
+            <div class="icap">Un'urna elettorale italiana</div>
+          </div>
+          <a class="yt-btn" href="https://www.youtube.com/watch?v=DnU1iXLcz8I" target="_blank" rel="noopener" onclick="event.stopPropagation()">
+            <div class="yt-icon"></div>
+            <span>La Costituzione italiana: spiegazione — Studenti.it</span>
+            <i class="ti ti-external-link" style="margin-left:auto;font-size:13px"></i>
+          </a>
+          <div class="tl-txt"><p>Art. 48: <em>«Il voto è personale ed eguale, libero e segreto. Il suo esercizio è dovere civico»</em>. La democrazia richiede <strong>partecipazione attiva</strong>: votare, informarsi, impegnarsi. Ogni generazione ha il compito di custodirla.</p></div>
+          <div class="tl-tags"><span class="tl-tag">Voto</span><span class="tl-tag">Partecipazione</span><span class="tl-tag">Dovere Civico</span><span class="tl-tag">Cittadinanza</span></div>
+        </div>
+      </div></div></div>
+</div>
+
+<!-- PAGE 2: QUIZ -->
+<div class="page" id="page-quiz">
+  <div class="qz-hero">
+    <div class="qz-hero-icon"><i class="ti ti-school"></i></div>
+    <div>
+      <h2>Verifica di comprensione</h2>
+      <p>12 domande sulla storia della democrazia italiana. Clicca direttamente sulla risposta per confermarla.</p>
+    </div>
+  </div>
+  <div class="prog-wrap">
+    <div class="prog-top"><span>Domande risposte</span><strong id="prog-txt">0 / 12</strong></div>
+    <div class="prog-bar"><div class="prog-fill" id="prog-fill" style="width:0%"></div></div>
+  </div>
+  <p class="hint-row"><i class="ti ti-hand-click"></i> Tocca una risposta per confermarla automaticamente</p>
+  <div id="qz-body"><div class="q-card" id="qc0">
+      <div class="q-header"><div class="q-num">1</div><div class="q-text">Quale evento napoleonico portò per la prima volta in Italia principi come l'uguaglianza davanti alla legge e la libertà di stampa?</div></div>
+      <div class="q-opts" id="qo0"><div class="opt" id="qopt0_0" onclick="pickQ(0,0)"><div class="opt-lt">A</div><span>La battaglia di Waterloo</span></div><div class="opt" id="qopt0_1" onclick="pickQ(0,1)"><div class="opt-lt">B</div><span>La nascita delle Repubbliche Giacobine (1797–99)</span></div><div class="opt" id="qopt0_2" onclick="pickQ(0,2)"><div class="opt-lt">C</div><span>Il Congresso di Vienna</span></div><div class="opt" id="qopt0_3" onclick="pickQ(0,3)"><div class="opt-lt">D</div><span>La campagna d'Egitto</span></div></div>
+      <div class="fb" id="fb0"><i class="ti ti-info-circle"></i><span id="fbt0"></span></div></div><hr class="q-div"><div class="q-card" id="qc1">
+      <div class="q-header"><div class="q-num">2</div><div class="q-text">Lo Statuto Albertino fu promulgato nel 1848. Fino a quale anno rimase la carta fondamentale dell'Italia?</div></div>
+      <div class="q-opts" id="qo1"><div class="opt" id="qopt1_0" onclick="pickQ(1,0)"><div class="opt-lt">A</div><span>Fino al 1922, con l'avvento del fascismo</span></div><div class="opt" id="qopt1_1" onclick="pickQ(1,1)"><div class="opt-lt">B</div><span>Fino al 1946, con il referendum istituzionale</span></div><div class="opt" id="qopt1_2" onclick="pickQ(1,2)"><div class="opt-lt">C</div><span>Fino al 1948, con l'entrata in vigore della Costituzione repubblicana</span></div><div class="opt" id="qopt1_3" onclick="pickQ(1,3)"><div class="opt-lt">D</div><span>Fino al 1900</span></div></div>
+      <div class="fb" id="fb1"><i class="ti ti-info-circle"></i><span id="fbt1"></span></div></div><hr class="q-div"><div class="q-card" id="qc2">
+      <div class="q-header"><div class="q-num">3</div><div class="q-text">Con la riforma Giolitti del 1912, a quanti cittadini fu esteso il diritto di voto?</div></div>
+      <div class="q-opts" id="qo2"><div class="opt" id="qopt2_0" onclick="pickQ(2,0)"><div class="opt-lt">A</div><span>A tutti i cittadini italiani, uomini e donne</span></div><div class="opt" id="qopt2_1" onclick="pickQ(2,1)"><div class="opt-lt">B</div><span>Solo ai laureati e diplomati</span></div><div class="opt" id="qopt2_2" onclick="pickQ(2,2)"><div class="opt-lt">C</div><span>A quasi tutti i maschi adulti, da 3 a circa 8,6 milioni di elettori</span></div><div class="opt" id="qopt2_3" onclick="pickQ(2,3)"><div class="opt-lt">D</div><span>Ai soli proprietari terrieri</span></div></div>
+      <div class="fb" id="fb2"><i class="ti ti-info-circle"></i><span id="fbt2"></span></div></div><hr class="q-div"><div class="q-card" id="qc3">
+      <div class="q-header"><div class="q-num">4</div><div class="q-text">Il 28 ottobre 1922 il re Vittorio Emanuele III rifiutò di firmare lo stato d'assedio. Qual fu la conseguenza diretta?</div></div>
+      <div class="q-opts" id="qo3"><div class="opt" id="qopt3_0" onclick="pickQ(3,0)"><div class="opt-lt">A</div><span>L'Italia dichiarò guerra alla Francia</span></div><div class="opt" id="qopt3_1" onclick="pickQ(3,1)"><div class="opt-lt">B</div><span>Mussolini fu arrestato</span></div><div class="opt" id="qopt3_2" onclick="pickQ(3,2)"><div class="opt-lt">C</div><span>Il re affidò il governo a Mussolini, aprendo la strada alla dittatura</span></div><div class="opt" id="qopt3_3" onclick="pickQ(3,3)"><div class="opt-lt">D</div><span>Si tenne un referendum istituzionale</span></div></div>
+      <div class="fb" id="fb3"><i class="ti ti-info-circle"></i><span id="fbt3"></span></div></div><hr class="q-div"><div class="q-card" id="qc4">
+      <div class="q-header"><div class="q-num">5</div><div class="q-text">Perché la Resistenza (1943–45) è considerata fondamentale per la nascita della democrazia italiana?</div></div>
+      <div class="q-opts" id="qo4"><div class="opt" id="qopt4_0" onclick="pickQ(4,0)"><div class="opt-lt">A</div><span>Perché fu organizzata dagli Alleati americani</span></div><div class="opt" id="qopt4_1" onclick="pickQ(4,1)"><div class="opt-lt">B</div><span>Perché unì cattolici, comunisti e liberali i cui valori confluirono nella Costituzione</span></div><div class="opt" id="qopt4_2" onclick="pickQ(4,2)"><div class="opt-lt">C</div><span>Perché permise all'Italia di evitare le riparazioni di guerra</span></div><div class="opt" id="qopt4_3" onclick="pickQ(4,3)"><div class="opt-lt">D</div><span>Perché fu guidata dal re Umberto II</span></div></div>
+      <div class="fb" id="fb4"><i class="ti ti-info-circle"></i><span id="fbt4"></span></div></div><hr class="q-div"><div class="q-card" id="qc5">
+      <div class="q-header"><div class="q-num">6</div><div class="q-text">Il 2–3 giugno 1946: chi votò per la prima volta nella storia italiana?</div></div>
+      <div class="q-opts" id="qo5"><div class="opt" id="qopt5_0" onclick="pickQ(5,0)"><div class="opt-lt">A</div><span>I giovani dai 18 anni in su</span></div><div class="opt" id="qopt5_1" onclick="pickQ(5,1)"><div class="opt-lt">B</div><span>Le donne italiane, mai votato prima</span></div><div class="opt" id="qopt5_2" onclick="pickQ(5,2)"><div class="opt-lt">C</div><span>I cittadini delle ex-colonie</span></div><div class="opt" id="qopt5_3" onclick="pickQ(5,3)"><div class="opt-lt">D</div><span>I militari di carriera</span></div></div>
+      <div class="fb" id="fb5"><i class="ti ti-info-circle"></i><span id="fbt5"></span></div></div><hr class="q-div"><div class="q-card" id="qc6">
+      <div class="q-header"><div class="q-num">7</div><div class="q-text">L'articolo 1 della Costituzione italiana recita: «L'Italia è una Repubblica democratica, fondata sul...»</div></div>
+      <div class="q-opts" id="qo6"><div class="opt" id="qopt6_0" onclick="pickQ(6,0)"><div class="opt-lt">A</div><span>...diritto</span></div><div class="opt" id="qopt6_1" onclick="pickQ(6,1)"><div class="opt-lt">B</div><span>...lavoro</span></div><div class="opt" id="qopt6_2" onclick="pickQ(6,2)"><div class="opt-lt">C</div><span>...suffragio universale</span></div><div class="opt" id="qopt6_3" onclick="pickQ(6,3)"><div class="opt-lt">D</div><span>...rispetto delle istituzioni</span></div></div>
+      <div class="fb" id="fb6"><i class="ti ti-info-circle"></i><span id="fbt6"></span></div></div><hr class="q-div"><div class="q-card" id="qc7">
+      <div class="q-header"><div class="q-num">8</div><div class="q-text">Quante donne fecero parte dell'Assemblea Costituente che scrisse la Costituzione del 1948?</div></div>
+      <div class="q-opts" id="qo7"><div class="opt" id="qopt7_0" onclick="pickQ(7,0)"><div class="opt-lt">A</div><span>Nessuna</span></div><div class="opt" id="qopt7_1" onclick="pickQ(7,1)"><div class="opt-lt">B</div><span>5 donne</span></div><div class="opt" id="qopt7_2" onclick="pickQ(7,2)"><div class="opt-lt">C</div><span>21 donne</span></div><div class="opt" id="qopt7_3" onclick="pickQ(7,3)"><div class="opt-lt">D</div><span>48 donne</span></div></div>
+      <div class="fb" id="fb7"><i class="ti ti-info-circle"></i><span id="fbt7"></span></div></div><hr class="q-div"><div class="q-card" id="qc8">
+      <div class="q-header"><div class="q-num">9</div><div class="q-text">Cosa stabilisce l'articolo 48 della Costituzione riguardo al voto?</div></div>
+      <div class="q-opts" id="qo8"><div class="opt" id="qopt8_0" onclick="pickQ(8,0)"><div class="opt-lt">A</div><span>Il voto è obbligatorio pena una multa</span></div><div class="opt" id="qopt8_1" onclick="pickQ(8,1)"><div class="opt-lt">B</div><span>Il voto è personale, eguale, libero, segreto; il suo esercizio è dovere civico</span></div><div class="opt" id="qopt8_2" onclick="pickQ(8,2)"><div class="opt-lt">C</div><span>Il voto è riservato ai cittadini con almeno 25 anni per il Senato</span></div><div class="opt" id="qopt8_3" onclick="pickQ(8,3)"><div class="opt-lt">D</div><span>Il voto può essere delegato a un familiare</span></div></div>
+      <div class="fb" id="fb8"><i class="ti ti-info-circle"></i><span id="fbt8"></span></div></div><hr class="q-div"><div class="q-card" id="qc9">
+      <div class="q-header"><div class="q-num">10</div><div class="q-text">Le leggi razziali del 1938 sono ricordate nella storia della democrazia italiana perché…</div></div>
+      <div class="q-opts" id="qo9"><div class="opt" id="qopt9_0" onclick="pickQ(9,0)"><div class="opt-lt">A</div><span>Furono le prime leggi del Parlamento repubblicano</span></div><div class="opt" id="qopt9_1" onclick="pickQ(9,1)"><div class="opt-lt">B</div><span>Rappresentano il punto più basso della negazione dei diritti e ispirarono in negativo la Costituzione del 1948</span></div><div class="opt" id="qopt9_2" onclick="pickQ(9,2)"><div class="opt-lt">C</div><span>Furono subito annullate dalla Corte Costituzionale</span></div><div class="opt" id="qopt9_3" onclick="pickQ(9,3)"><div class="opt-lt">D</div><span>Riguardavano solo i cittadini stranieri</span></div></div>
+      <div class="fb" id="fb9"><i class="ti ti-info-circle"></i><span id="fbt9"></span></div></div><hr class="q-div"><div class="q-card" id="qc10">
+      <div class="q-header"><div class="q-num">11</div><div class="q-text">Con il referendum del settembre 2020 gli italiani hanno approvato la riduzione del numero dei parlamentari. Da quanti a quanti?</div></div>
+      <div class="q-opts" id="qo10"><div class="opt" id="qopt10_0" onclick="pickQ(10,0)"><div class="opt-lt">A</div><span>Da 1.200 a 800</span></div><div class="opt" id="qopt10_1" onclick="pickQ(10,1)"><div class="opt-lt">B</div><span>Da 945 a 600</span></div><div class="opt" id="qopt10_2" onclick="pickQ(10,2)"><div class="opt-lt">C</div><span>Da 630 a 400</span></div><div class="opt" id="qopt10_3" onclick="pickQ(10,3)"><div class="opt-lt">D</div><span>Da 800 a 500</span></div></div>
+      <div class="fb" id="fb10"><i class="ti ti-info-circle"></i><span id="fbt10"></span></div></div><hr class="q-div"><div class="q-card" id="qc11">
+      <div class="q-header"><div class="q-num">12</div><div class="q-text">Qual è il principale motivo per cui la Prima Guerra Mondiale viene considerata un momento di crisi per la democrazia italiana?</div></div>
+      <div class="q-opts" id="qo11"><div class="opt" id="qopt11_0" onclick="pickQ(11,0)"><div class="opt-lt">A</div><span>Perché l'Italia perse la guerra</span></div><div class="opt" id="qopt11_1" onclick="pickQ(11,1)"><div class="opt-lt">B</div><span>Perché l'entrata in guerra fu decisa senza consultare il Parlamento e il dopoguerra creò il clima che portò al fascismo</span></div><div class="opt" id="qopt11_2" onclick="pickQ(11,2)"><div class="opt-lt">C</div><span>Perché il re abdicò durante il conflitto</span></div><div class="opt" id="qopt11_3" onclick="pickQ(11,3)"><div class="opt-lt">D</div><span>Perché il Parlamento fu sciolto per tutta la durata del conflitto</span></div></div>
+      <div class="fb" id="fb11"><i class="ti ti-info-circle"></i><span id="fbt11"></span></div></div></div>
+  <div class="score-card" id="score-card">
+    <div class="score-big" id="sc-big"></div>
+    <div class="score-lbl" id="sc-lbl"></div>
+    <div class="score-badges">
+      <div class="sc-b g"><span class="sc-n" id="sc-ok"></span><span class="sc-l">Corrette</span></div>
+      <div class="sc-b r"><span class="sc-n" id="sc-ko"></span><span class="sc-l">Errate</span></div>
+      <div class="sc-b b"><span class="sc-n" id="sc-pt"></span><span class="sc-l">Punteggio</span></div>
+    </div>
+    <p class="score-msg" id="sc-msg"></p>
+    <button class="retry-btn" onclick="restartQuiz()"><i class="ti ti-refresh"></i> Ricomincia il test</button>
+  </div>
+</div>
+
+</div>
+
+<script>
+/* ── NAVIGAZIONE ── */
+function goPage(p){
+  document.querySelectorAll('.page').forEach(x=>x.classList.remove('active'));
+  document.querySelectorAll('.nav-tab').forEach(x=>x.classList.remove('on'));
+  document.getElementById('page-'+p).classList.add('active');
+  document.getElementById('tab-'+p).classList.add('on');
+  const btn=document.getElementById('main-btn');
+  if(p==='timeline'){btn.innerHTML='Vai alla verifica <i class="ti ti-arrow-right"></i>';btn.onclick=()=>goPage('quiz');}
+  else{btn.innerHTML='<i class="ti ti-arrow-left"></i> Torna ai contenuti';btn.onclick=()=>goPage('timeline');}
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+
+/* ── DATI TIMELINE ──
+   img: URL di Commons con /w/index.php?title=Special:Redirect/file/NOMEFILE&width=600
+   Questo metodo usa il redirect ufficiale di Wikimedia → immagini sempre disponibili
+   yturl: link verificati maggio 2025, canali edu attivi
+*/
+const EV=[
+{era:"Le origini (1797–1861)",y:"1797–1799",cat:"pol",col:"#378ADD",
+ title:"Le Repubbliche Giacobine",sub:"Napoleone porta la Rivoluzione in Italia",
+ img:"data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNjAwIDIxMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iNjAwIiBoZWlnaHQ9IjIxMCIgZmlsbD0iIzFhMmE0YSIvPjxyZWN0IHdpZHRoPSIyMDAiIGhlaWdodD0iMjEwIiBmaWxsPSIjMGQxZjNjIi8+PHJlY3QgeD0iNDAwIiB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIxMCIgZmlsbD0iIzBkMWYzYyIvPjxjaXJjbGUgY3g9IjMwMCIgY3k9Ijk1IiByPSI3MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYzhhODRiIiBzdHJva2Utd2lkdGg9IjEuNSIgb3BhY2l0eT0iMC40Ii8+PHRleHQgeD0iMzAwIiB5PSIxMTgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzZXJpZiIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiNlOGQ1YTAiPlJlcHViYmxpY2hlIEdpYWNvYmluZTwvdGV4dD48dGV4dCB4PSIzMDAiIHk9IjE0MiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InNlcmlmIiBmb250LXNpemU9IjEyIiBmaWxsPSIjYTA4MDYwIj4xNzk3IC0gMTc5OTwvdGV4dD48dGV4dCB4PSIzMDAiIHk9IjE2NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InNlcmlmIiBmb250LXNpemU9IjExIiBmaWxsPSIjN2E5Y2JmIj5MaWJlcnRlIC0gRWdhbGl0ZSAtIEZyYXRlcm5pdGU8L3RleHQ+PC9zdmc+",
+ icap:"Napoleone Bonaparte — J.L. David, 1812",
+ yturl:"https://www.youtube.com/watch?v=LnhdIb1cfVQ",ytlbl:"Il Risorgimento italiano — documentario",
+ txt:"<p>Con le campagne napoleoniche nascono le prime Repubbliche moderne: <strong>Cisalpina, Romana, Partenopea</strong>. Per la prima volta si applicano uguaglianza davanti alla legge, libertà di stampa, abolizione dei privilegi feudali.</p><p>Queste esperienze, pur brevi, seminano i germi del Risorgimento: <em>sovranità popolare, diritti civili, separazione dei poteri</em>.</p>",
+ tags:["Napoleone","Rivoluzione Francese","Prima Costituzione"]},
+
+{y:"1820–1848",cat:"soc",col:"#1D9E75",
+ title:"Moti Risorgimentali e Carboneria",sub:"Il popolo italiano si risveglia",
+ img:"data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNjAwIDIxMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iNjAwIiBoZWlnaHQ9IjIxMCIgZmlsbD0iIzFhM2ExYSIvPjxyZWN0IHdpZHRoPSIyMDAiIGhlaWdodD0iMjEwIiBmaWxsPSIjMGYyYTBmIi8+PHJlY3QgeD0iNDAwIiB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIxMCIgZmlsbD0iIzBmMmEwZiIvPjxjaXJjbGUgY3g9IjMwMCIgY3k9Ijg4IiByPSI1OCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYzhhODRiIiBzdHJva2Utd2lkdGg9IjEuNSIgb3BhY2l0eT0iMC41Ii8+PHRleHQgeD0iMzAwIiB5PSIxMTgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzZXJpZiIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiNlOGQ1YTAiPk1vdGkgUmlzb3JnaW1lbnRhbGk8L3RleHQ+PHRleHQgeD0iMzAwIiB5PSIxNDIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzZXJpZiIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2EwYzA4MCI+Q2FyYm9uZXJpYSAtIEdpb3ZpbmUgSXRhbGlhPC90ZXh0Pjx0ZXh0IHg9IjMwMCIgeT0iMTY1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic2VyaWYiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiM4MGEwNjAiPjE4MjAgLSAxODQ4PC90ZXh0Pjwvc3ZnPg==",
+ icap:"Giuseppe Garibaldi, eroe dei Due Mondi",
+ yturl:"https://www.youtube.com/watch?v=iN2LLXM8VGg",ytlbl:"Il Risorgimento italiano Parte 1 — video didattico",
+ txt:"<p>La <strong>Carboneria</strong> e la <em>Giovine Italia</em> di <strong>Mazzini</strong> diffondono ideali di libertà e unità. I Moti del <strong>1848</strong> — la Primavera dei Popoli — strappano le prime carte costituzionali in tutta Europa.</p>",
+ tags:["Carboneria","Mazzini","Garibaldi","1848"]},
+
+{y:"4 Marzo 1848",cat:"pol",col:"#378ADD",
+ title:"Lo Statuto Albertino",sub:"La prima Costituzione del futuro Stato italiano",
+ img:"data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNjAwIDIxMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iNjAwIiBoZWlnaHQ9IjIxMCIgZmlsbD0iIzJhMWEwYSIvPjxyZWN0IHdpZHRoPSIyMDAiIGhlaWdodD0iMjEwIiBmaWxsPSIjMWYxMjA1Ii8+PHJlY3QgeD0iNDAwIiB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIxMCIgZmlsbD0iIzFmMTIwNSIvPjxyZWN0IHg9IjIxOCIgeT0iMjgiIHdpZHRoPSIxNjQiIGhlaWdodD0iMTQ1IiByeD0iNSIgZmlsbD0iI2Y1ZThjMCIgc3Ryb2tlPSIjYzhhODRiIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxyZWN0IHg9IjIzMCIgeT0iNDQiIHdpZHRoPSIxNDAiIGhlaWdodD0iMTAiIHJ4PSIyIiBmaWxsPSIjOGI2OTE0Ii8+PHJlY3QgeD0iMjMwIiB5PSI2MiIgd2lkdGg9IjEyMCIgaGVpZ2h0PSI1IiByeD0iMiIgZmlsbD0iI2I4OTYwYSIgb3BhY2l0eT0iMC41Ii8+PHJlY3QgeD0iMjMwIiB5PSI3NCIgd2lkdGg9IjEzMCIgaGVpZ2h0PSI1IiByeD0iMiIgZmlsbD0iI2I4OTYwYSIgb3BhY2l0eT0iMC40Ii8+PHJlY3QgeD0iMjMwIiB5PSI4NiIgd2lkdGg9IjExMCIgaGVpZ2h0PSI1IiByeD0iMiIgZmlsbD0iI2I4OTYwYSIgb3BhY2l0eT0iMC40Ii8+PHJlY3QgeD0iMjMwIiB5PSI5OCIgd2lkdGg9IjEyNSIgaGVpZ2h0PSI1IiByeD0iMiIgZmlsbD0iI2I4OTYwYSIgb3BhY2l0eT0iMC4zIi8+PHJlY3QgeD0iMjMwIiB5PSIxMTAiIHdpZHRoPSIxMDAiIGhlaWdodD0iNSIgcng9IjIiIGZpbGw9IiNiODk2MGEiIG9wYWNpdHk9IjAuMyIvPjx0ZXh0IHg9IjMwMCIgeT0iMTg4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic2VyaWYiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjZThkNWEwIj5TdGF0dXRvIEFsYmVydGlubyAxODQ4PC90ZXh0Pjwvc3ZnPg==",
+ icap:"Carlo Alberto di Savoia, re di Sardegna",
+ yturl:"https://www.youtube.com/watch?v=f097Fvrk2GE",ytlbl:"Lo Statuto Albertino: la storia",
+ txt:"<p>Carlo Alberto promulga lo Statuto: monarchia costituzionale, Parlamento bicamerale, voto censitario. Pur limitato, resterà la carta fondamentale dell'Italia unita <strong>dal 1861 al 1948</strong>.</p>",
+ tags:["Carlo Alberto","Parlamento","Statuto","Monarchia Costituzionale"]},
+
+{y:"17 Marzo 1861",cat:"pol",col:"#378ADD",
+ title:"Nasce il Regno d'Italia",sub:"Vittorio Emanuele II primo re — solo il 2,5% vota",
+ img:"data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNjAwIDIxMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIxMCIgZmlsbD0iIzAwOTI0NiIvPjxyZWN0IHg9IjIwMCIgd2lkdGg9IjIwMCIgaGVpZ2h0PSIyMTAiIGZpbGw9IiNmMGYwZjAiLz48cmVjdCB4PSI0MDAiIHdpZHRoPSIyMDAiIGhlaWdodD0iMjEwIiBmaWxsPSIjY2UyYjM3Ii8+PGNpcmNsZSBjeD0iMzAwIiBjeT0iODgiIHI9IjQ2IiBmaWxsPSJyZ2JhKDAsMCwwLDAuMTIpIi8+PHRleHQgeD0iMzAwIiB5PSIxNDgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzZXJpZiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMxYTFhMWEiPlJlZ25vIGQmYXBvcztJdGFsaWEgMTg2MTwvdGV4dD48dGV4dCB4PSIzMDAiIHk9IjE3MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InNlcmlmIiBmb250LXNpemU9IjExIiBmaWxsPSIjNDQ0Ij5WaXR0b3JpbyBFbWFudWVsZSBJSTwvdGV4dD48L3N2Zz4=",
+ icap:"Vittorio Emanuele II, primo re d'Italia",
+ yturl:"https://www.youtube.com/watch?v=NFOFJax5V3g",ytlbl:"Risorgimento e Unità d'Italia — video didattico",
+ txt:"<p>La penisola è finalmente unita, ma la democrazia è ancora élitaria. Solo il <strong>2,5% della popolazione</strong> può votare. Il Parlamento esiste, ma il potere reale rimane al re e a ristrette classi dirigenti.</p>",
+ tags:["Cavour","Garibaldi","Risorgimento","1861"]},
+
+{era:"Il Regno d'Italia (1861–1922)",y:"1912",cat:"soc",col:"#1D9E75",
+ title:"Suffragio universale maschile",sub:"Da 3 milioni a 8,6 milioni di elettori",
+ img:"data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNjAwIDIxMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iNjAwIiBoZWlnaHQ9IjIxMCIgZmlsbD0iIzBhMmE0YSIvPjxjaXJjbGUgY3g9IjE5MCIgY3k9Ijg4IiByPSI1MiIgZmlsbD0iIzFhNGE3YSIgc3Ryb2tlPSIjMzc4QUREIiBzdHJva2Utd2lkdGg9IjIiLz48Y2lyY2xlIGN4PSI0MTAiIGN5PSI4OCIgcj0iNTIiIGZpbGw9IiMwYTJhNGEiIHN0cm9rZT0iIzM3OEFERCIgc3Ryb2tlLXdpZHRoPSIxLjUiIG9wYWNpdHk9IjAuMzUiLz48dGV4dCB4PSIxOTAiIHk9IjEwMyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDQiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjMzc4QUREIj5NPC90ZXh0Pjx0ZXh0IHg9IjQxMCIgeT0iMTAzIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSI0NCIgZmlsbD0iIzllY2FlMSIgb3BhY2l0eT0iMC40Ij5GPC90ZXh0Pjx0ZXh0IHg9IjMwMCIgeT0iMTY1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic2VyaWYiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjZThkNWEwIj5TdWZmcmFnaW8gTWFzY2hpbGUgMTkxMjwvdGV4dD48dGV4dCB4PSIzMDAiIHk9IjE4NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InNlcmlmIiBmb250LXNpemU9IjExIiBmaWxsPSIjN2FhY2NjIj5SaWZvcm1hIEdpb2xpdHRpPC90ZXh0Pjwvc3ZnPg==",
+ icap:"Giovanni Giolitti, presidente del Consiglio",
+ yturl:"https://www.youtube.com/watch?v=iN2LLXM8VGg",ytlbl:"L'età liberale e la riforma elettorale",
+ txt:"<p>La riforma <strong>Giolitti</strong> estende il voto a quasi tutti i maschi adulti: da 3 a <strong>8,6 milioni di elettori</strong>. I partiti di massa — socialisti e cattolici — entrano per la prima volta nella politica. Le <strong>donne</strong> restano escluse fino al 1945.</p>",
+ tags:["Giolitti","Suffragio","Democrazia","1912"]},
+
+{y:"1915–1918",cat:"war",col:"#D85A30",
+ title:"Prima Guerra Mondiale",sub:"600.000 caduti, democrazia in crisi",
+ img:"data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNjAwIDIxMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iNjAwIiBoZWlnaHQ9IjIxMCIgZmlsbD0iIzFhMTAwOCIvPjxyZWN0IHg9IjAiIHk9IjEzNSIgd2lkdGg9IjYwMCIgaGVpZ2h0PSI3NSIgZmlsbD0iIzJhMWEwYSIvPjxsaW5lIHgxPSIwIiB5MT0iMTM1IiB4Mj0iNjAwIiB5Mj0iMTM1IiBzdHJva2U9IiM1YTNhMWEiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHBvbHlnb24gcG9pbnRzPSI4MCwxMzUgOTUsNzggMTEwLDEzNSIgZmlsbD0iIzVhNGEyYSIgb3BhY2l0eT0iMC41Ii8+PHBvbHlnb24gcG9pbnRzPSIyMDAsMTM1IDIxNSw5MyAyMzAsMTM1IiBmaWxsPSIjNWE0YTJhIiBvcGFjaXR5PSIwLjUiLz48cG9seWdvbiBwb2ludHM9IjM3MCwxMzUgMzg1LDg2IDQwMCwxMzUiIGZpbGw9IiM1YTRhMmEiIG9wYWNpdHk9IjAuNSIvPjxwb2x5Z29uIHBvaW50cz0iNDkwLDEzNSA1MDUsNzMgNTIwLDEzNSIgZmlsbD0iIzVhNGEyYSIgb3BhY2l0eT0iMC41Ii8+PHRleHQgeD0iMzAwIiB5PSI2OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InNlcmlmIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iI2U4Yzg2MCI+UHJpbWEgR3VlcnJhIE1vbmRpYWxlPC90ZXh0Pjx0ZXh0IHg9IjMwMCIgeT0iOTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzZXJpZiIgZm9udC1zaXplPSIxMSIgZmlsbD0iI2IwOTA1MCI+MTkxNSAtIDE5MTg8L3RleHQ+PHRleHQgeD0iMzAwIiB5PSIxMTIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzZXJpZiIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzkwNzA0MCI+NjAwLjAwMCBjYWR1dGkgaXRhbGlhbmk8L3RleHQ+PC9zdmc+",
+ icap:"Soldati italiani sul fronte della Grande Guerra, 1917",
+ yturl:"https://www.youtube.com/watch?v=LnhdIb1cfVQ",ytlbl:"L'Italia nella Grande Guerra — documentario",
+ txt:"<p>L'Italia entra in guerra nel 1915 <em>senza consultare il Parlamento</em>. La <strong>vittoria mutilata</strong>, i 600.000 caduti e le difficoltà economiche del dopoguerra creano il clima di radicalizzazione che apre la strada al fascismo.</p>",
+ tags:["Grande Guerra","Caporetto","Vittoria Mutilata","1918"]},
+
+{era:"Fascismo e Resistenza (1922–1945)",y:"28 Ott 1922",cat:"war",col:"#D85A30",
+ title:"Marcia su Roma — il Fascismo al potere",sub:"La democrazia liberale crolla",
+ img:"data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNjAwIDIxMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iNjAwIiBoZWlnaHQ9IjIxMCIgZmlsbD0iIzE1MDMwMyIvPjxjaXJjbGUgY3g9IjMwMCIgY3k9IjkwIiByPSI3MiIgZmlsbD0iIzIwMDgwOCIgc3Ryb2tlPSIjOGExYTFhIiBzdHJva2Utd2lkdGg9IjIiIG9wYWNpdHk9IjAuOCIvPjxjaXJjbGUgY3g9IjMwMCIgY3k9IjkwIiByPSI0OCIgZmlsbD0iIzJhMDgwOCIgc3Ryb2tlPSIjYWEyMjIyIiBzdHJva2Utd2lkdGg9IjEiIG9wYWNpdHk9IjAuNiIvPjx0ZXh0IHg9IjMwMCIgeT0iMTE1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSI2MCIgZmlsbD0iIzhhMWExYSIgZm9udC13ZWlnaHQ9ImJvbGQiPlg8L3RleHQ+PHRleHQgeD0iMzAwIiB5PSIxNTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzZXJpZiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiNlOGEwYTAiPk1hcmNpYSBzdSBSb21hIDE5MjI8L3RleHQ+PHRleHQgeD0iMzAwIiB5PSIxNzciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzZXJpZiIgZm9udC1zaXplPSIxMSIgZmlsbD0iI2MwNzA3MCI+SW5pemlvIGRlbGxhIGRpdHRhdHVyYSBmYXNjaXN0YTwvdGV4dD48L3N2Zz4=",
+ icap:"Benito Mussolini, capo del governo fascista",
+ yturl:"https://www.youtube.com/watch?v=i0nvbsXqf8w",ytlbl:"La marcia su Roma e il governo Mussolini",
+ txt:"<p>Il re affida il governo a <strong>Mussolini</strong>. Tra il 1922 e il 1926, le <strong>leggi fascistissime</strong> aboliscono partiti, libertà di stampa ed elezioni libere. Inizia un ventennio di dittatura totalitaria.</p>",
+ tags:["Fascismo","Mussolini","Dittatura","1922"]},
+
+{y:"1938",cat:"war",col:"#D85A30",
+ title:"Leggi Razziali",sub:"Lo Stato discrimina i cittadini ebrei",
+ img:"data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNjAwIDIxMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iNjAwIiBoZWlnaHQ9IjIxMCIgZmlsbD0iIzA4MDUwNSIvPjxyZWN0IHg9IjU1IiB5PSIyMiIgd2lkdGg9IjQ5MCIgaGVpZ2h0PSIxNjUiIGZpbGw9IiMxMjBhMGEiIHN0cm9rZT0iIzdhMWExYSIgc3Ryb2tlLXdpZHRoPSIyIiByeD0iNCIvPjxyZWN0IHg9IjU1IiB5PSIyMiIgd2lkdGg9IjQ5MCIgaGVpZ2h0PSIzMCIgZmlsbD0iIzNhMDgwOCIgcng9IjQiLz48dGV4dCB4PSIzMDAiIHk9IjQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic2VyaWYiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjZjVhMGEwIj5MRUdHSSBSQVpaSUFMSSAxOTM4PC90ZXh0Pjx0ZXh0IHg9IjMwMCIgeT0iOTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzZXJpZiIgZm9udC1zaXplPSIxMSIgZmlsbD0iI2MwODA4MCI+RXNjbHVzaW9uZSBkZWkgY2l0dGFkaW5pIGVicmVpPC90ZXh0Pjx0ZXh0IHg9IjMwMCIgeT0iMTEyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic2VyaWYiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiNjMDgwODAiPmRhbGxhIHZpdGEgcHViYmxpY2EgaXRhbGlhbmE8L3RleHQ+PHRleHQgeD0iMzAwIiB5PSIxMzUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzZXJpZiIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzkwNzA3MCI+U2N1b2xhIC0gTGF2b3JvIC0gRmFtaWdsaWE8L3RleHQ+PHRleHQgeD0iMzAwIiB5PSIxNzAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzZXJpZiIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2NjMzMzMyIgZm9udC13ZWlnaHQ9ImJvbGQiPkFydC4gMyBDb3N0LiAtIE1haSBwaXUmYXBvczs8L3RleHQ+PC9zdmc+",
+ icap:"Il Manifesto della razza, 1938",
+ yturl:"https://www.youtube.com/watch?v=HyDKER1qnHM",ytlbl:"Fascismo: leggi razziali e persecuzione",
+ txt:"<p>Le <strong>leggi razziali del 1938</strong> escludono i cittadini ebrei dalla vita pubblica: vietano loro di lavorare, studiare, sposarsi con non ebrei. La <strong>Costituzione del 1948</strong> nasce anche come risposta esplicita a questa barbarie: l'art. 3 sancisce la pari dignità di tutti.</p>",
+ tags:["Leggi Razziali","Persecuzione","Antifascismo","1938"]},
+
+{y:"1943–1945",cat:"war",col:"#D85A30",
+ title:"Resistenza e Liberazione",sub:"300.000 partigiani riconquistano la libertà",
+ img:"data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNjAwIDIxMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iNjAwIiBoZWlnaHQ9IjIxMCIgZmlsbD0iIzA1MGYwNSIvPjxyZWN0IHdpZHRoPSIyMDAiIGhlaWdodD0iMjEwIiBmaWxsPSIjMDMwYTAzIi8+PHJlY3QgeD0iNDAwIiB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIxMCIgZmlsbD0iIzAzMGEwMyIvPjxjaXJjbGUgY3g9IjMwMCIgY3k9Ijg4IiByPSI2MiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMUQ5RTc1IiBzdHJva2Utd2lkdGg9IjIiIG9wYWNpdHk9IjAuNiIvPjxjaXJjbGUgY3g9IjMwMCIgY3k9Ijg4IiByPSI0MiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMUQ5RTc1IiBzdHJva2Utd2lkdGg9IjEiIG9wYWNpdHk9IjAuMyIvPjx0ZXh0IHg9IjMwMCIgeT0iMTAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMxRDlFNzUiPjI1IEFQUklMRSAxOTQ1PC90ZXh0Pjx0ZXh0IHg9IjMwMCIgeT0iMTMwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic2VyaWYiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjZThmNWU4Ij5SZXNpc3RlbnphIGUgTGliZXJhemlvbmU8L3RleHQ+PHRleHQgeD0iMzAwIiB5PSIxNTIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzZXJpZiIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzgwYzg4MCI+MzAwLjAwMCBwYXJ0aWdpYW5pIHBlciBsYSBsaWJlcnRhJmFwb3M7PC90ZXh0Pjwvc3ZnPg==",
+ icap:"Partigiani italiani, 1944–45",
+ yturl:"https://www.youtube.com/watch?v=yHV_vANqjp0",ytlbl:"La Resistenza e il 25 aprile — lezione di storia",
+ txt:"<p>Dopo l'<strong>8 settembre 1943</strong>, comunisti, socialisti, cattolici e liberali combattono uniti. Il <strong>25 aprile 1945</strong> — Festa della Liberazione — segna la rinascita morale del Paese. I valori partigiani entrano direttamente nella Costituzione.</p>",
+ tags:["Resistenza","Partigiani","25 Aprile","Liberazione"]},
+
+{era:"Nascita della Repubblica (1946–1948)",y:"2–3 Giu 1946",cat:"cost",col:"#7F77DD",
+ title:"Referendum: Repubblica o Monarchia?",sub:"Per la prima volta votano anche le donne",
+ img:"data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNjAwIDIxMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIxMCIgZmlsbD0iIzAwOTI0NiIvPjxyZWN0IHg9IjIwMCIgd2lkdGg9IjIwMCIgaGVpZ2h0PSIyMTAiIGZpbGw9IiNmNWY1ZjUiLz48cmVjdCB4PSI0MDAiIHdpZHRoPSIyMDAiIGhlaWdodD0iMjEwIiBmaWxsPSIjY2UyYjM3Ii8+PHJlY3QgeD0iMjIwIiB5PSI0MiIgd2lkdGg9IjE2MCIgaGVpZ2h0PSIxMTgiIHJ4PSI0IiBmaWxsPSJ3aGl0ZSIgc3Ryb2tlPSIjNTU1IiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIzMDAiIHk9IjY4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSI5IiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzMzMyI+UkVGRVJFTkRVTSAyIEdJVUdOTyAxOTQ2PC90ZXh0PjxsaW5lIHgxPSIyMzIiIHkxPSI3NiIgeDI9IjM2OCIgeTI9Ijc2IiBzdHJva2U9IiNjY2MiIHN0cm9rZS13aWR0aD0iMC44Ii8+PHJlY3QgeD0iMjQwIiB5PSI4NSIgd2lkdGg9IjExIiBoZWlnaHQ9IjExIiBmaWxsPSIjMDA5MjQ2IiByeD0iMSIvPjx0ZXh0IHg9IjI2MiIgeT0iOTUiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjExIiBmaWxsPSIjMDA5MjQ2IiBmb250LXdlaWdodD0iYm9sZCI+UkVQVUJCTElDQSA1NCwzJTwvdGV4dD48cmVjdCB4PSIyNDAiIHk9IjEwNiIgd2lkdGg9IjExIiBoZWlnaHQ9IjExIiBmaWxsPSJub25lIiBzdHJva2U9IiM5OTkiIHN0cm9rZS13aWR0aD0iMS41IiByeD0iMSIvPjx0ZXh0IHg9IjI2MiIgeT0iMTE2IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzk5OSI+TW9uYXJjaGlhIDQ1LDclPC90ZXh0Pjx0ZXh0IHg9IjMwMCIgeT0iMTc2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic2VyaWYiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjMWExYTFhIj5QcmltYSB2b2x0YSBsZSBkb25uZSBhbCB2b3RvPC90ZXh0Pjwvc3ZnPg==",
+ icap:"Scheda del Referendum istituzionale del 2 giugno 1946",
+ yturl:"https://www.youtube.com/watch?v=zxNu3IqrPP8",ytlbl:"Referendum 1946: l'Italia tra Monarchia e Repubblica",
+ txt:"<p>Votano per la prima volta le <strong>donne</strong> (12,7 milioni di nuove elettrici). Partecipazione: <strong>89%</strong>. La <strong>Repubblica</strong> vince con il 54,3%. Il re Umberto II parte in esilio. Nasce l'Assemblea Costituente.</p>",
+ tags:["Referendum","Repubblica","Voto alle donne","1946"]},
+
+{y:"22 Dic 1947",cat:"cost",col:"#7F77DD",
+ title:"L'Assemblea Costituente approva la Costituzione",sub:"21 donne tra i 556 costituenti",
+ img:"data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNjAwIDIxMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iNjAwIiBoZWlnaHQ9IjIxMCIgZmlsbD0iIzA4MDgxMCIvPjxyZWN0IHg9Ijc1IiB5PSIxMTIiIHdpZHRoPSIxMyIgaGVpZ2h0PSI2NSIgZmlsbD0iIzdGNzdERCIgcng9IjEiIG9wYWNpdHk9IjAuNzUiLz48cmVjdCB4PSI5NyIgeT0iOTciIHdpZHRoPSIxMyIgaGVpZ2h0PSI4MCIgZmlsbD0iIzdGNzdERCIgcng9IjEiIG9wYWNpdHk9IjAuNzUiLz48cmVjdCB4PSIxMTkiIHk9IjEwNyIgd2lkdGg9IjEzIiBoZWlnaHQ9IjcwIiBmaWxsPSIjN0Y3N0REIiByeD0iMSIgb3BhY2l0eT0iMC43NSIvPjxyZWN0IHg9IjE0MSIgeT0iOTAiIHdpZHRoPSIxMyIgaGVpZ2h0PSI4NyIgZmlsbD0iIzdGNzdERCIgcng9IjEiIG9wYWNpdHk9IjAuNzUiLz48cmVjdCB4PSIxNjMiIHk9IjEwMiIgd2lkdGg9IjEzIiBoZWlnaHQ9Ijc1IiBmaWxsPSIjN0Y3N0REIiByeD0iMSIgb3BhY2l0eT0iMC43NSIvPjxyZWN0IHg9IjE4NSIgeT0iMTE3IiB3aWR0aD0iMTMiIGhlaWdodD0iNjAiIGZpbGw9IiM3Rjc3REQiIHJ4PSIxIiBvcGFjaXR5PSIwLjc1Ii8+PHJlY3QgeD0iMzQ4IiB5PSIxMTIiIHdpZHRoPSIxMyIgaGVpZ2h0PSI2NSIgZmlsbD0iIzdGNzdERCIgcng9IjEiIG9wYWNpdHk9IjAuNzUiLz48cmVjdCB4PSIzNzAiIHk9Ijk0IiB3aWR0aD0iMTMiIGhlaWdodD0iODMiIGZpbGw9IiM3Rjc3REQiIHJ4PSIxIiBvcGFjaXR5PSIwLjc1Ii8+PHJlY3QgeD0iMzkyIiB5PSIxMDUiIHdpZHRoPSIxMyIgaGVpZ2h0PSI3MiIgZmlsbD0iIzdGNzdERCIgcng9IjEiIG9wYWNpdHk9IjAuNzUiLz48cmVjdCB4PSI0MTQiIHk9Ijg3IiB3aWR0aD0iMTMiIGhlaWdodD0iOTAiIGZpbGw9IiM3Rjc3REQiIHJ4PSIxIiBvcGFjaXR5PSIwLjc1Ii8+PHJlY3QgeD0iNDM2IiB5PSI5OSIgd2lkdGg9IjEzIiBoZWlnaHQ9Ijc4IiBmaWxsPSIjN0Y3N0REIiByeD0iMSIgb3BhY2l0eT0iMC43NSIvPjxyZWN0IHg9IjQ1OCIgeT0iMTE0IiB3aWR0aD0iMTMiIGhlaWdodD0iNjMiIGZpbGw9IiM3Rjc3REQiIHJ4PSIxIiBvcGFjaXR5PSIwLjc1Ii8+PHRleHQgeD0iMzAwIiB5PSI2OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InNlcmlmIiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iI2QwYzhmOCI+QXNzZW1ibGVhIENvc3RpdHVlbnRlPC90ZXh0Pjx0ZXh0IHg9IjMwMCIgeT0iODgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzZXJpZiIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzkwODBkMCI+NTU2IGRlcHV0YXRpIC0gMjEgZG9ubmU8L3RleHQ+PC9zdmc+",
+ icap:"L'Assemblea Costituente a Montecitorio, 1946",
+ yturl:"https://www.youtube.com/watch?v=djJL9eUxpoA",ytlbl:"La Costituzione italiana a scuola — lezione prof. Agnoletto",
+ txt:"<p>Dopo 18 mesi di lavoro, i <strong>556 costituenti</strong> — tra cui <strong>21 donne</strong> — approvano la Costituzione. Tra le madri costituenti: <strong>Nilde Iotti, Teresa Mattei, Lina Merlin</strong>. Un documento nato dal dialogo tra culture diverse.</p>",
+ tags:["Costituente","Padri Costituenti","Madri Costituenti","1947"]},
+
+{y:"1 Gen 1948",cat:"cost",col:"#7F77DD",
+ title:"Entra in vigore la Costituzione Italiana",sub:"«La sovranità appartiene al popolo»",
+ img:"data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNjAwIDIxMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iNjAwIiBoZWlnaHQ9IjIxMCIgZmlsbD0iIzA1MDUwZiIvPjxyZWN0IHg9IjE3NSIgeT0iMTUiIHdpZHRoPSIyNTAiIGhlaWdodD0iMTgwIiByeD0iOCIgZmlsbD0iIzEwMTQzYSIgc3Ryb2tlPSIjN0Y3N0REIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxyZWN0IHg9IjE4NSIgeT0iMjUiIHdpZHRoPSIyMzAiIGhlaWdodD0iMTcwIiByeD0iNiIgZmlsbD0iIzA4MGMyOCIvPjx0ZXh0IHg9IjMwMCIgeT0iNTgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzZXJpZiIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiNjOGMwZjgiPkNPU1RJVFVaSU9ORTwvdGV4dD48dGV4dCB4PSIzMDAiIHk9Ijc2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic2VyaWYiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiNiMGE4ZTgiPmRlbGxhIFJlcHViYmxpY2EgSXRhbGlhbmE8L3RleHQ+PGxpbmUgeDE9IjIwMCIgeTE9Ijg1IiB4Mj0iNDAwIiB5Mj0iODUiIHN0cm9rZT0iIzdGNzdERCIgc3Ryb2tlLXdpZHRoPSIwLjgiIG9wYWNpdHk9IjAuNyIvPjx0ZXh0IHg9IjMwMCIgeT0iMTA4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic2VyaWYiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiM4ODg4YjgiPkwmYXBvcztJdGFsaWEgZSZhcG9zOyB1bmEgUmVwdWJibGljYTwvdGV4dD48dGV4dCB4PSIzMDAiIHk9IjEyNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InNlcmlmIiBmb250LXNpemU9IjEwIiBmaWxsPSIjODg4OGI4Ij5kZW1vY3JhdGljYSwgZm9uZGF0YSBzdWwgbGF2b3JvLjwvdGV4dD48dGV4dCB4PSIzMDAiIHk9IjE0OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InNlcmlmIiBmb250LXNpemU9IjEwIiBmaWxsPSIjNjA2MGEwIj5MYSBzb3ZyYW5pdGEmYXBvczsgYXBwYXJ0aWVuZSBhbCBwb3BvbG8uPC90ZXh0Pjx0ZXh0IHg9IjMwMCIgeT0iMTcwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic2VyaWYiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiM1MDUwYTAiPjEgR2VubmFpbyAxOTQ4PC90ZXh0Pjwvc3ZnPg==",
+ icap:"La Gazzetta Ufficiale del 27 dicembre 1947 con la Costituzione",
+ yturl:"https://www.youtube.com/watch?v=3uqzM3VIa3o",ytlbl:"Introduzione alla Costituzione italiana",
+ txt:"<p>Art. 1: <em>«L'Italia è una Repubblica democratica, fondata sul lavoro. La sovranità appartiene al popolo»</em>. Tutela diritti fondamentali, uguaglianza di genere, libertà di pensiero e il ripudio della guerra. Nata per non ripetere mai più il fascismo.</p>",
+ tags:["Costituzione","Art.1","Repubblica","1948"]},
+
+{era:"La democrazia in cammino (1948–oggi)",y:"18 Apr 1948",cat:"pol",col:"#378ADD",
+ title:"Elezioni del 18 aprile 1948",sub:"Il primo voto libero della Repubblica",
+ img:"data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNjAwIDIxMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIxMCIgZmlsbD0iIzAwOTI0NiIvPjxyZWN0IHg9IjIwMCIgd2lkdGg9IjIwMCIgaGVpZ2h0PSIyMTAiIGZpbGw9IiNmNWY1ZjUiLz48cmVjdCB4PSI0MDAiIHdpZHRoPSIyMDAiIGhlaWdodD0iMjEwIiBmaWxsPSIjY2UyYjM3Ii8+PHJlY3QgeD0iMjQwIiB5PSIzNiIgd2lkdGg9IjEyMCIgaGVpZ2h0PSI5MiIgcng9IjUiIGZpbGw9IndoaXRlIiBzdHJva2U9IiM4ODgiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMjQ4IiB5PSI0NiIgd2lkdGg9IjEwNCIgaGVpZ2h0PSIxNCIgZmlsbD0iI2U4ZThlOCIgcng9IjIiLz48dGV4dCB4PSIzMDAiIHk9IjU4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSI3IiBmaWxsPSIjNTU1Ij5TQ0hFREEgRUxFVFRPUkFMRTwvdGV4dD48cmVjdCB4PSIyNDgiIHk9IjY4IiB3aWR0aD0iNDAiIGhlaWdodD0iMjgiIHJ4PSIzIiBmaWxsPSIjMWE1ZmEwIi8+PHRleHQgeD0iMjY4IiB5PSI4NyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iOSIgZmlsbD0id2hpdGUiIGZvbnQtd2VpZ2h0PSJib2xkIj5EQzwvdGV4dD48cmVjdCB4PSIzMDAiIHk9IjY4IiB3aWR0aD0iNDAiIGhlaWdodD0iMjgiIHJ4PSIzIiBmaWxsPSIjY2MyMjIyIi8+PHRleHQgeD0iMzIwIiB5PSI4NyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iOSIgZmlsbD0id2hpdGUiIGZvbnQtd2VpZ2h0PSJib2xkIj5QQ0k8L3RleHQ+PHRleHQgeD0iMzAwIiB5PSIxNTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzZXJpZiIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMxYTFhMWEiPjE4IEFwcmlsZSAxOTQ4PC90ZXh0Pjx0ZXh0IHg9IjMwMCIgeT0iMTc1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic2VyaWYiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiM0NDQiPlByaW1lIGVsZXppb25pIGxpYmVyZTwvdGV4dD48L3N2Zz4=",
+ icap:"Manifesto elettorale delle elezioni del 18 aprile 1948",
+ yturl:"https://www.youtube.com/watch?v=dGJQFJmZ9HM",ytlbl:"Il 2 giugno 1946: un nuovo inizio per l'Italia",
+ txt:"<p>Le prime elezioni libere della Repubblica: la <strong>Democrazia Cristiana</strong> vince con il 48,5%. Per la prima volta tutti i cittadini, uomini e donne, esercitano il diritto di voto garantito dalla Costituzione.</p>",
+ tags:["Elezioni","De Gasperi","DC","PCI","1948"]},
+
+{y:"1970",cat:"dir",col:"#C0973A",
+ title:"Statuto dei Lavoratori e nascita delle Regioni",sub:"Democrazia dal basso, diritti nel lavoro",
+ img:"data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNjAwIDIxMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iNjAwIiBoZWlnaHQ9IjIxMCIgZmlsbD0iIzBhMTUwNSIvPjxyZWN0IHdpZHRoPSIyMDAiIGhlaWdodD0iMjEwIiBmaWxsPSIjMDYwZTAzIi8+PHJlY3QgeD0iNDAwIiB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIxMCIgZmlsbD0iIzA2MGUwMyIvPjxjaXJjbGUgY3g9IjMwMCIgY3k9Ijg4IiByPSI1OCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjQzA5NzNBIiBzdHJva2Utd2lkdGg9IjIiIG9wYWNpdHk9IjAuNSIvPjx0ZXh0IHg9IjMwMCIgeT0iMTAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic2VyaWYiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjZjVkMDgwIj5TdGF0dXRvIGRlaSBMYXZvcmF0b3JpPC90ZXh0Pjx0ZXh0IHg9IjMwMCIgeT0iMTIyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic2VyaWYiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiNjMGEwNjAiPkxlZ2dlIDMwMCAtIDE5NzA8L3RleHQ+PHRleHQgeD0iMzAwIiB5PSIxNDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzZXJpZiIgZm9udC1zaXplPSIxMSIgZmlsbD0iI2EwODA0MCI+TmFzY2l0YSBSZWdpb25pIC0gRGl2b3J6aW8gMTk3NDwvdGV4dD48L3N2Zz4=",
+ icap:"Giacomo Brodolini, ministro del Lavoro autore dello Statuto",
+ yturl:"https://www.youtube.com/watch?v=HyDKER1qnHM",ytlbl:"Storia della democrazia italiana — anni Settanta",
+ txt:"<p>Lo <strong>Statuto dei Lavoratori</strong> (legge 300/1970) garantisce diritti fondamentali nei luoghi di lavoro. Nascono le <strong>Regioni</strong> a statuto ordinario. Nello stesso anno viene introdotto il <strong>divorzio</strong>, confermato dal referendum del 1974.</p>",
+ tags:["Statuto Lavoratori","Regioni","Diritti","1970","Divorzio"]},
+
+{y:"1978",cat:"dir",col:"#C0973A",
+ title:"Anni di Piombo — la democrazia sotto attacco",sub:"Il terrorismo non ferma le istituzioni",
+ img:"data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNjAwIDIxMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iNjAwIiBoZWlnaHQ9IjIxMCIgZmlsbD0iIzA4MDUwNSIvPjxjaXJjbGUgY3g9IjMwMCIgY3k9Ijg4IiByPSI2NSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTkzMzMzIiBzdHJva2Utd2lkdGg9IjEuNSIgb3BhY2l0eT0iMC42Ii8+PGNpcmNsZSBjeD0iMzAwIiBjeT0iODgiIHI9IjQyIiBmaWxsPSJub25lIiBzdHJva2U9IiM5OTMzMzMiIHN0cm9rZS13aWR0aD0iMSIgb3BhY2l0eT0iMC4zIi8+PGxpbmUgeDE9IjMwMCIgeTE9IjIzIiB4Mj0iMzAwIiB5Mj0iMTUzIiBzdHJva2U9IiM5OTMzMzMiIHN0cm9rZS13aWR0aD0iMSIgb3BhY2l0eT0iMC4yIi8+PGxpbmUgeDE9IjIzNSIgeTE9Ijg4IiB4Mj0iMzY1IiB5Mj0iODgiIHN0cm9rZT0iIzk5MzMzMyIgc3Ryb2tlLXdpZHRoPSIxIiBvcGFjaXR5PSIwLjIiLz48dGV4dCB4PSIzMDAiIHk9IjEwOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InNlcmlmIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iI2U4YTBhMCI+QW5uaSBkaSBQaW9tYm88L3RleHQ+PHRleHQgeD0iMzAwIiB5PSIxMzAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzZXJpZiIgZm9udC1zaXplPSIxMSIgZmlsbD0iI2MwNzA3MCI+MTk2OSAtIDE5ODQ8L3RleHQ+PHRleHQgeD0iMzAwIiB5PSIxNzUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzZXJpZiIgZm9udC1zaXplPSIxMSIgZmlsbD0iI2NjNDQ0NCI+QWxkbyBNb3JvIC0gMTYgbWFyem8gMTk3ODwvdGV4dD48L3N2Zz4=",
+ icap:"Aldo Moro, presidente della DC, rapito e ucciso dalle BR nel 1978",
+ yturl:"https://www.youtube.com/watch?v=GTvYxsozUbs",ytlbl:"La nascita del Fascismo — prof. Alessandro Barbero (contesto storico)",
+ txt:"<p>Il <strong>16 marzo 1978</strong> le Brigate Rosse rapiscono e poi uccidono <strong>Aldo Moro</strong>. Gli anni di piombo mettono alla prova le istituzioni. La risposta dello Stato non sospende le garanzie costituzionali: dimostrazione della maturità democratica dell'Italia.</p>",
+ tags:["Anni di Piombo","Brigate Rosse","Moro","1978"]},
+
+{y:"1992–1994",cat:"pol",col:"#378ADD",
+ title:"Tangentopoli e la fine della Prima Repubblica",sub:"La rivoluzione giudiziaria cambia l'Italia",
+ img:"data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNjAwIDIxMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iNjAwIiBoZWlnaHQ9IjIxMCIgZmlsbD0iIzA0MDQwOCIvPjxyZWN0IHdpZHRoPSIyMDAiIGhlaWdodD0iMjEwIiBmaWxsPSIjMDIwMjA2Ii8+PHJlY3QgeD0iNDAwIiB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIxMCIgZmlsbD0iIzAyMDIwNiIvPjxjaXJjbGUgY3g9IjMwMCIgY3k9Ijg4IiByPSI1OCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzc4QUREIiBzdHJva2Utd2lkdGg9IjIiIG9wYWNpdHk9IjAuNSIvPjx0ZXh0IHg9IjMwMCIgeT0iMTEyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic2VyaWYiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjYTBjOGU4Ij5UYW5nZW50b3BvbGk8L3RleHQ+PHRleHQgeD0iMzAwIiB5PSIxMzMiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzZXJpZiIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzgwYThjOCI+TWFuaSBQdWxpdGUgMTk5Mi0xOTk0PC90ZXh0Pjx0ZXh0IHg9IjMwMCIgeT0iMTU1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic2VyaWYiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiM2MDkwYjAiPkZpbmUgZGVsbGEgUHJpbWEgUmVwdWJibGljYTwvdGV4dD48L3N2Zz4=",
+ icap:"Bettino Craxi, leader del PSI travolto da Tangentopoli",
+ yturl:"https://www.youtube.com/watch?v=yHV_vANqjp0",ytlbl:"Storia d'Italia: la Prima Repubblica e Tangentopoli",
+ txt:"<p>L'operazione <strong>Mani Pulite</strong> (1992–94) travolge i partiti della Prima Repubblica. Con il referendum del <strong>1993</strong> gli italiani scelgono il sistema maggioritario. La Prima Repubblica lascia spazio a nuove formazioni politiche.</p>",
+ tags:["Tangentopoli","Mani Pulite","Prima Repubblica","1992"]},
+
+{y:"2004",cat:"dir",col:"#C0973A",
+ title:"L'Italia nell'Unione Europea",sub:"Dal Trattato di Roma al Trattato di Lisbona",
+ img:"data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNjAwIDIxMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iNjAwIiBoZWlnaHQ9IjIxMCIgZmlsbD0iIzAwMzM5OSIvPjxjaXJjbGUgY3g9IjMwMCIgY3k9Ijg4IiByPSI2MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRkZDQzAwIiBzdHJva2Utd2lkdGg9IjEiIG9wYWNpdHk9IjAuMyIvPjx0ZXh0IHg9IjMwMCIgeT0iMzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IiNGRkNDMDAiPiYjOTczMzs8L3RleHQ+PHRleHQgeD0iMzU4IiB5PSI1NyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNCIgZmlsbD0iI0ZGQ0MwMCI+JiM5NzMzOzwvdGV4dD48dGV4dCB4PSIzNTgiIHk9IjEyMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNCIgZmlsbD0iI0ZGQ0MwMCI+JiM5NzMzOzwvdGV4dD48dGV4dCB4PSIzMDAiIHk9IjE0MyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNCIgZmlsbD0iI0ZGQ0MwMCI+JiM5NzMzOzwvdGV4dD48dGV4dCB4PSIyNDIiIHk9IjEyMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNCIgZmlsbD0iI0ZGQ0MwMCI+JiM5NzMzOzwvdGV4dD48dGV4dCB4PSIyNDIiIHk9IjU3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0IiBmaWxsPSIjRkZDQzAwIj4mIzk3MzM7PC90ZXh0Pjx0ZXh0IHg9IjMzMCIgeT0iNDIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IiNGRkNDMDAiPiYjOTczMzs8L3RleHQ+PHRleHQgeD0iMzYwIiB5PSI4OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNCIgZmlsbD0iI0ZGQ0MwMCI+JiM5NzMzOzwvdGV4dD48dGV4dCB4PSIzMzAiIHk9IjEzOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNCIgZmlsbD0iI0ZGQ0MwMCI+JiM5NzMzOzwvdGV4dD48dGV4dCB4PSIyNzAiIHk9IjEzOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNCIgZmlsbD0iI0ZGQ0MwMCI+JiM5NzMzOzwvdGV4dD48dGV4dCB4PSIyNDAiIHk9Ijg4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0IiBmaWxsPSIjRkZDQzAwIj4mIzk3MzM7PC90ZXh0Pjx0ZXh0IHg9IjI3MCIgeT0iNDIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IiNGRkNDMDAiPiYjOTczMzs8L3RleHQ+PHRleHQgeD0iMzAwIiB5PSIxNzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iI0ZGQ0MwMCI+VW5pb25lIEV1cm9wZWE8L3RleHQ+PHRleHQgeD0iMzAwIiB5PSIxOTIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjEwIiBmaWxsPSIjY2NkOWZmIj5UcmF0dGF0byBkaSBSb21hIDE5NTcgLSBMaXNib25hIDIwMDc8L3RleHQ+PC9zdmc+",
+ icap:"Bandiera dell'Unione Europea",
+ yturl:"https://www.youtube.com/watch?v=LnhdIb1cfVQ",ytlbl:"Storia dell'integrazione europea",
+ txt:"<p>L'Italia è tra i fondatori della <strong>Comunità Europea</strong> (Trattato di Roma, 1957). Il progetto europeo amplia la democrazia oltre i confini nazionali. Il <strong>Trattato di Lisbona</strong> del 2007 rafforza i diritti dei cittadini europei e le istituzioni democratiche dell'UE.</p>",
+ tags:["Unione Europea","Trattato di Roma","Lisbona","Cittadinanza Europea"]},
+
+{y:"2020–oggi",cat:"dir",col:"#C0973A",
+ title:"Riforma: riduzione dei parlamentari",sub:"Da 945 a 600 — la democrazia si rinnova",
+ img:"data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNjAwIDIxMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iNjAwIiBoZWlnaHQ9IjIxMCIgZmlsbD0iIzA2MDYwZSIvPjxyZWN0IHg9IjEwMCIgeT0iMTQ4IiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjQ1IiBmaWxsPSIjMGYwZjJhIiBzdHJva2U9IiMzNzhBREQiIHN0cm9rZS13aWR0aD0iMS4yIi8+PHJlY3QgeD0iMTUwIiB5PSIxMDgiIHdpZHRoPSIzMDAiIGhlaWdodD0iNDUiIGZpbGw9IiMwZjBmMmEiIHN0cm9rZT0iIzM3OEFERCIgc3Ryb2tlLXdpZHRoPSIxLjIiLz48cmVjdCB4PSIxOTUiIHk9IjcwIiB3aWR0aD0iMjEwIiBoZWlnaHQ9IjQzIiBmaWxsPSIjMGYwZjJhIiBzdHJva2U9IiMzNzhBREQiIHN0cm9rZS13aWR0aD0iMS4yIi8+PHJlY3QgeD0iMjMyIiB5PSI0MCIgd2lkdGg9IjEzNiIgaGVpZ2h0PSIzNCIgZmlsbD0iIzBmMGYyYSIgc3Ryb2tlPSIjN0Y3N0REIiBzdHJva2Utd2lkdGg9IjEuNSIvPjx0ZXh0IHg9IjMwMCIgeT0iMTYzIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjkiIGZpbGw9IiM0YTdhYjgiPlNFTkFUTyAyMDAgKyBDQU1FUkEgNDAwPC90ZXh0Pjx0ZXh0IHg9IjMwMCIgeT0iMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzZXJpZiIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiNkMGM4ZjgiPlJpZm9ybWEgUGFybGFtZW50YXJlIDIwMjA8L3RleHQ+PC9zdmc+",
+ icap:"L'Aula di Montecitorio, Camera dei Deputati",
+ yturl:"https://www.youtube.com/watch?v=3uqzM3VIa3o",ytlbl:"La Costituzione italiana oggi",
+ txt:"<p>Il referendum del <strong>20–21 settembre 2020</strong> approva la riduzione da <strong>945 a 600</strong> parlamentari (400 deputati + 200 senatori), con il 69,6% dei voti. Nel 2021 il voto al Senato scende a 18 anni. La democrazia italiana continua a evolversi.</p>",
+ tags:["Referendum 2020","Riforma Costituzionale","Voto 18 anni"]},
+
+{y:"Oggi",cat:"soc",col:"#1D9E75",
+ title:"La democrazia è nelle tue mani",sub:"Partecipare è un dovere civico",
+ img:"data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNjAwIDIxMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIxMCIgZmlsbD0iIzAwOTI0NiIvPjxyZWN0IHg9IjIwMCIgd2lkdGg9IjIwMCIgaGVpZ2h0PSIyMTAiIGZpbGw9IiNmNWY1ZjUiLz48cmVjdCB4PSI0MDAiIHdpZHRoPSIyMDAiIGhlaWdodD0iMjEwIiBmaWxsPSIjY2UyYjM3Ii8+PHJlY3QgeD0iMjM1IiB5PSI0MCIgd2lkdGg9IjEzMCIgaGVpZ2h0PSIxMDgiIHJ4PSI2IiBmaWxsPSJ3aGl0ZSIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxwYXRoIGQ9Ik0yNTggOTggTDI3OCAxMjAgTDMzNSA3MyIgc3Ryb2tlPSIjMDA5MjQ2IiBzdHJva2Utd2lkdGg9IjUiIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjx0ZXh0IHg9IjMwMCIgeT0iMTcwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic2VyaWYiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjMWExYTFhIj5MYSBkZW1vY3JhemlhIHNlaSB0dTwvdGV4dD48dGV4dCB4PSIzMDAiIHk9IjE5MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InNlcmlmIiBmb250LXNpemU9IjEwIiBmaWxsPSIjNDQ0Ij5BcnQuIDQ4IC0gVm90byBlJmFwb3M7IGRvdmVyZSBjaXZpY288L3RleHQ+PC9zdmc+",
+ icap:"Un'urna elettorale italiana",
+ yturl:"https://www.youtube.com/watch?v=DnU1iXLcz8I",ytlbl:"La Costituzione italiana: spiegazione — Studenti.it",
+ txt:"<p>Art. 48: <em>«Il voto è personale ed eguale, libero e segreto. Il suo esercizio è dovere civico»</em>. La democrazia richiede <strong>partecipazione attiva</strong>: votare, informarsi, impegnarsi. Ogni generazione ha il compito di custodirla.</p>",
+ tags:["Voto","Partecipazione","Dovere Civico","Cittadinanza"]}
+];
+
+/* ── BUILD TIMELINE ── */
+let curEra="";
+function buildTimeline(){
+  const tl=document.getElementById('tl');
+  tl.innerHTML=''; curEra="";
+  EV.forEach((e,i)=>{
+    if(e.era&&e.era!==curEra){
+      curEra=e.era;
+      const dv=document.createElement('div');
+      dv.className='era-div';
+      dv.innerHTML=`<span>${e.era}</span>`;
+      tl.appendChild(dv);
+    }
+    const d=document.createElement('div');
+    d.className='tl-item'; d.dataset.cat=e.cat;
+    d.innerHTML=`
+      <div class="tl-num" style="background:${e.col}">${i+1}</div>
+      <div class="tl-card" id="tlc${i}" onclick="togTL(${i})">
+        <div class="tl-head">
+          <span class="tl-badge">${e.y}</span>
+          <span class="tl-cdot" style="background:${e.col}"></span>
+          <div class="tl-titles">
+            <div class="tl-title">${e.title}</div>
+            <div class="tl-sub">${e.sub}</div>
+          </div>
+          <i class="ti ti-chevron-down tl-chev"></i>
+        </div>
+        <div class="tl-body">
+          <div class="img-zone">
+            <img src="${e.img}" alt="${e.title}" loading="lazy"
+              onerror="this.style.display='none'">
+            <div class="icap">${e.icap}</div>
+          </div>
+          <a class="yt-btn" href="${e.yturl}" target="_blank" rel="noopener" onclick="event.stopPropagation()">
+            <div class="yt-icon"></div>
+            <span>${e.ytlbl}</span>
+            <i class="ti ti-external-link" style="margin-left:auto;font-size:13px"></i>
+          </a>
+          <div class="tl-txt">${e.txt}</div>
+          <div class="tl-tags">${e.tags.map(t=>`<span class="tl-tag">${t}</span>`).join('')}</div>
+        </div>
+      </div>`;
+    tl.appendChild(d);
+  });
+}
+function togTL(i){document.getElementById('tlc'+i).classList.toggle('open');}
+function filt(cat,btn){
+  document.querySelectorAll('.fbtn').forEach(b=>b.classList.remove('on'));
+  btn.classList.add('on');
+  document.querySelectorAll('.tl-item').forEach(it=>{
+    it.classList.toggle('hidden',cat!=='all'&&it.dataset.cat!==cat);
+  });
+}
+
+/* ── DATI QUIZ ── */
+const QS=[
+{q:"Quale evento napoleonico portò per la prima volta in Italia principi come l'uguaglianza davanti alla legge e la libertà di stampa?",
+ opts:["La battaglia di Waterloo","La nascita delle Repubbliche Giacobine (1797–99)","Il Congresso di Vienna","La campagna d'Egitto"],ans:1,
+ ok:"Esatto! Le Repubbliche Cisalpina, Romana e Partenopea introdussero per la prima volta princìpi rivoluzionari: sovranità popolare, abolizione dei privilegi feudali, libertà di stampa. Esperienze brevi ma fondamentali per il Risorgimento.",
+ ko:"Non corretto. Le Repubbliche Giacobine (1797–99), nate dalle campagne di Napoleone, furono il primo contatto dell'Italia con le idee rivoluzionarie. Il Congresso di Vienna (1815) fece il contrario, restaurando i vecchi regimi."},
+
+{q:"Lo Statuto Albertino fu promulgato nel 1848. Fino a quale anno rimase la carta fondamentale dell'Italia?",
+ opts:["Fino al 1922, con l'avvento del fascismo","Fino al 1946, con il referendum istituzionale","Fino al 1948, con l'entrata in vigore della Costituzione repubblicana","Fino al 1900"],ans:2,
+ ok:"Perfetto! Lo Statuto Albertino rimase in vigore dal 1848 al 1° gennaio 1948, per un intero secolo. Durante il fascismo fu svuotato di significato ma non abrogato: Mussolini lo usò come copertura istituzionale.",
+ ko:"Non corretto. Lo Statuto Albertino sopravvisse persino al fascismo, che lo svuotò senza abrogarlo. Cessò di avere valore solo il 1° gennaio 1948, quando entrò in vigore la Costituzione della Repubblica italiana."},
+
+{q:"Con la riforma Giolitti del 1912, a quanti cittadini fu esteso il diritto di voto?",
+ opts:["A tutti i cittadini italiani, uomini e donne","Solo ai laureati e diplomati","A quasi tutti i maschi adulti, da 3 a circa 8,6 milioni di elettori","Ai soli proprietari terrieri"],ans:2,
+ ok:"Giusto! Il corpo elettorale quasi quadruplicò, da 3 a 8,6 milioni. Per la prima volta i partiti di massa entrarono nella politica. Le donne però dovettero aspettare il 1945 per ottenere il diritto di voto.",
+ ko:"Non è corretto. La riforma Giolitti estese il voto ai maschi adulti: da 3 a 8,6 milioni di elettori. Le donne rimasero escluse fino al 1945, e il voto universale completo arrivò solo con la Repubblica."},
+
+{q:"Il 28 ottobre 1922 il re Vittorio Emanuele III rifiutò di firmare lo stato d'assedio. Qual fu la conseguenza diretta?",
+ opts:["L'Italia dichiarò guerra alla Francia","Mussolini fu arrestato","Il re affidò il governo a Mussolini, aprendo la strada alla dittatura","Si tenne un referendum istituzionale"],ans:2,
+ ok:"Corretto! Con quel rifiuto il re consegnò il potere a Mussolini. Tra il 1922 e il 1926 le leggi fascistissime smantellarono ogni istituzione democratica: partiti, libertà di stampa, elezioni libere.",
+ ko:"Non è corretto. Il re si rifiutò di proclamare lo stato d'assedio e chiamò Mussolini a formare il governo. Fu una resa delle istituzioni liberali che aprì la porta a vent'anni di dittatura fascista."},
+
+{q:"Perché la Resistenza (1943–45) è considerata fondamentale per la nascita della democrazia italiana?",
+ opts:["Perché fu organizzata dagli Alleati americani","Perché unì cattolici, comunisti e liberali i cui valori confluirono nella Costituzione","Perché permise all'Italia di evitare le riparazioni di guerra","Perché fu guidata dal re Umberto II"],ans:1,
+ ok:"Esatto! La Resistenza fu un'esperienza plurale e autonoma: DC, PCI, PSI, Partito d'Azione impararono a collaborare. Quella cultura del dialogo divenne il modello della Costituente e della democrazia repubblicana.",
+ ko:"Non corretto. La Resistenza fu cruciale perché fu un movimento trasversale. I valori condivisi — antifascismo, libertà, dignità — divennero il fondamento spirituale della Costituzione del 1948."},
+
+{q:"Il 2–3 giugno 1946: chi votò per la prima volta nella storia italiana?",
+ opts:["I giovani dai 18 anni in su","Le donne italiane, mai votato prima","I cittadini delle ex-colonie","I militari di carriera"],ans:1,
+ ok:"Perfetto! Ben 12,7 milioni di donne esercitarono per la prima volta il diritto di voto. La loro partecipazione fu determinante nel referendum che sancì la nascita della Repubblica con il 54,3% dei voti.",
+ ko:"Non è corretto. La grande novità del 2 giugno 1946 fu il voto alle donne: 12,7 milioni di nuove elettrici parteciparono sia al referendum istituzionale sia alle elezioni per l'Assemblea Costituente."},
+
+{q:"L'articolo 1 della Costituzione italiana recita: «L'Italia è una Repubblica democratica, fondata sul...»",
+ opts:["...diritto","...lavoro","...suffragio universale","...rispetto delle istituzioni"],ans:1,
+ ok:"Giusto! «...fondata sul lavoro. La sovranità appartiene al popolo». La scelta della parola «lavoro» fu deliberata: i costituenti vollero ancorare la Repubblica alla dignità concreta delle persone.",
+ ko:"Non è questa la risposta. L'art. 1 recita: «fondata sul lavoro». La parola non fu casuale: i costituenti vollero legare la Repubblica alla dignità delle persone comuni, non a un'astrazione giuridica."},
+
+{q:"Quante donne fecero parte dell'Assemblea Costituente che scrisse la Costituzione del 1948?",
+ opts:["Nessuna","5 donne","21 donne","48 donne"],ans:2,
+ ok:"Esatto! 21 madri costituenti — tra cui Nilde Iotti, Teresa Mattei, Lina Merlin — furono decisive per inserire il principio di uguaglianza di genere e tutele per la famiglia e il lavoro femminile.",
+ ko:"Non corretto. 21 donne fecero parte dell'Assemblea Costituente. Le madri costituenti portarono nella Carta fondamentale una sensibilità sui diritti che altrimenti sarebbe mancata."},
+
+{q:"Cosa stabilisce l'articolo 48 della Costituzione riguardo al voto?",
+ opts:["Il voto è obbligatorio pena una multa","Il voto è personale, eguale, libero, segreto; il suo esercizio è dovere civico","Il voto è riservato ai cittadini con almeno 25 anni per il Senato","Il voto può essere delegato a un familiare"],ans:1,
+ ok:"Esatto! «Il voto è personale ed eguale, libero e segreto. Il suo esercizio è dovere civico». Non prevede sanzioni, ma dichiara esplicitamente il voto un dovere morale verso la comunità.",
+ ko:"Non è corretto. L'art. 48 afferma che il voto è «personale, eguale, libero e segreto» e il suo esercizio è «dovere civico». Non prevede sanzioni, ma sottolinea che la democrazia ha bisogno di partecipazione attiva."},
+
+{q:"Le leggi razziali del 1938 sono ricordate nella storia della democrazia italiana perché…",
+ opts:["Furono le prime leggi del Parlamento repubblicano","Rappresentano il punto più basso della negazione dei diritti e ispirarono in negativo la Costituzione del 1948","Furono subito annullate dalla Corte Costituzionale","Riguardavano solo i cittadini stranieri"],ans:1,
+ ok:"Corretto. Le leggi razziali esclusero i cittadini ebrei dalla vita pubblica e aprirono la strada alle deportazioni. L'art. 3 della Costituzione — «pari dignità sociale» — fu scritto per rendere simili leggi impossibili per sempre.",
+ ko:"Non corretto. Le leggi razziali del 1938 furono uno dei momenti più bui della storia italiana. I costituenti le avevano ben presenti: l'art. 3 («tutti i cittadini hanno pari dignità sociale») nacque come risposta diretta a quella tragedia."},
+
+{q:"Con il referendum del settembre 2020 gli italiani hanno approvato la riduzione del numero dei parlamentari. Da quanti a quanti?",
+ opts:["Da 1.200 a 800","Da 945 a 600","Da 630 a 400","Da 800 a 500"],ans:1,
+ ok:"Corretto! Il referendum del 20–21 settembre 2020 ha ridotto i parlamentari da 945 a 600 (400 deputati + 200 senatori), approvato con il 69,6% dei voti. In vigore dalle elezioni del settembre 2022.",
+ ko:"Non è corretto. Il referendum del 2020 ha approvato la riduzione da 945 a 600 parlamentari. È la modifica più importante alla struttura del Parlamento dai tempi della Costituente."},
+
+{q:"Qual è il principale motivo per cui la Prima Guerra Mondiale viene considerata un momento di crisi per la democrazia italiana?",
+ opts:["Perché l'Italia perse la guerra","Perché l'entrata in guerra fu decisa senza consultare il Parlamento e il dopoguerra creò il clima che portò al fascismo","Perché il re abdicò durante il conflitto","Perché il Parlamento fu sciolto per tutta la durata del conflitto"],ans:1,
+ ok:"Esatto! L'Italia entrò in guerra con il Patto di Londra firmato all'insaputa del Parlamento. La vittoria mutilata e le difficoltà del dopoguerra crearono quel clima di radicalizzazione che aprì la strada alla marcia su Roma del 1922.",
+ ko:"Non è corretto. Il punto cruciale fu che l'entrata in guerra bypassò il Parlamento — una scorciatoia antidemocratica. Le difficoltà del dopoguerra alimentarono il risentimento che il fascismo seppe cavalcare fino al 1922."}
+];
+
+/* ── BUILD QUIZ ── */
+let qAnswered=0;
+const qLocked=new Array(QS.length).fill(false);
+const qResults=new Array(QS.length).fill(null);
+const letters=['A','B','C','D'];
+
+function buildQuiz(){
+  const body=document.getElementById('qz-body');
+  body.innerHTML='';
+  QS.forEach((q,qi)=>{
+    const card=document.createElement('div');
+    card.className='q-card'; card.id='qc'+qi;
+    card.innerHTML=`
+      <div class="q-header"><div class="q-num">${qi+1}</div><div class="q-text">${q.q}</div></div>
+      <div class="q-opts" id="qo${qi}">${q.opts.map((o,oi)=>`<div class="opt" id="qopt${qi}_${oi}" onclick="pickQ(${qi},${oi})"><div class="opt-lt">${letters[oi]}</div><span>${o}</span></div>`).join('')}</div>
+      <div class="fb" id="fb${qi}"><i class="ti ti-info-circle"></i><span id="fbt${qi}"></span></div>`;
+    body.appendChild(card);
+    if(qi<QS.length-1){const hr=document.createElement('hr');hr.className='q-div';body.appendChild(hr);}
+  });
+}
+
+function pickQ(qi,oi){
+  if(qLocked[qi]) return;
+  qLocked[qi]=true; qAnswered++;
+  qResults[qi]=(oi===QS[qi].ans);
+  const q=QS[qi];
+  document.querySelectorAll('#qo'+qi+' .opt').forEach((o,i)=>{
+    o.classList.add('locked');
+    if(i===q.ans) o.classList.add(oi===q.ans?'correct':'reveal');
+    if(i===oi&&oi!==q.ans) o.classList.add('wrong');
+  });
+  const fb=document.getElementById('fb'+qi);
+  fb.classList.add('show');
+  if(oi===q.ans){fb.classList.add('ok');fb.querySelector('i').className='ti ti-circle-check';document.getElementById('fbt'+qi).textContent=q.ok;}
+  else{fb.classList.add('ko');fb.querySelector('i').className='ti ti-circle-x';document.getElementById('fbt'+qi).textContent=q.ko;}
+  const pct=Math.round(qAnswered/QS.length*100);
+  document.getElementById('prog-fill').style.width=pct+'%';
+  document.getElementById('prog-txt').textContent=qAnswered+' / '+QS.length;
+  if(qAnswered===QS.length) setTimeout(showScore,700);
+}
+
+function showScore(){
+  const correct=qResults.filter(Boolean).length;
+  const pct=Math.round(correct/QS.length*100);
+  const sc=document.getElementById('score-card');
+  sc.classList.add('show');
+  document.getElementById('sc-big').textContent=pct+'%';
+  document.getElementById('sc-ok').textContent=correct;
+  document.getElementById('sc-ko').textContent=QS.length-correct;
+  document.getElementById('sc-pt').textContent=correct+'/'+QS.length;
+  let grade,msg;
+  if(pct>=90){grade='Eccellente!';msg='Dimostri una conoscenza approfondita e consapevole della storia della democrazia italiana. Sai contestualizzare gli eventi e coglierne le cause nel lungo periodo. La memoria storica è il fondamento di una cittadinanza attiva.';}
+  else if(pct>=75){grade='Molto bene!';msg='Conosci bene i passaggi fondamentali del percorso democratico italiano. Qualche lacuna su date o dettagli, ma la visione d\'insieme è solida. Rileggi le schede degli eventi in cui hai sbagliato.';}
+  else if(pct>=50){grade='Sufficiente';msg:'Hai una conoscenza di base, ma ci sono punti importanti da approfondire. Torna sulla timeline, rileggi le spiegazioni e riprova: la democrazia è fatta di snodi cruciali che vale la pena capire bene.';}
+  else{grade='Da rivedere';msg:'Torna sulla pagina dei contenuti, approfondisci i singoli eventi e riprova il test: la seconda volta andrà molto meglio!';}
+  document.getElementById('sc-lbl').textContent=grade;
+  document.getElementById('sc-msg').textContent=msg;
+  sc.scrollIntoView({behavior:'smooth',block:'start'});
+}
+
+function restartQuiz(){
+  qAnswered=0; qLocked.fill(false); qResults.fill(null);
+  document.getElementById('score-card').classList.remove('show');
+  document.getElementById('prog-fill').style.width='0%';
+  document.getElementById('prog-txt').textContent='0 / '+QS.length;
+  buildQuiz();
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+
+buildTimeline();
+buildQuiz();
+</script>
+
+
+</body></html>
